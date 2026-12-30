@@ -16,7 +16,7 @@
   <rect x="1" y="1" width="818" height="298" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
 
   <!-- Title & Subtitle -->
-  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">30 秒四步弱网排障：由近及远切分链路，精准定位 Wi-Fi、宽带、路由跳还是 DNS 的锅</text>
+  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">30 秒四步弱网排查：由近及远分段测试，快速分清 Wi-Fi、宽带、路由跳还是 DNS 问题</text>
   <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">按顺序在终端敲四条命令（Windows 对应 ping -n / tracert / nslookup），切忌上来盲目重启一切</text>
 
   <!-- TOP PIPELINE (5 Nodes + 4 Labeled Arrows) -->

@@ -10,7 +10,7 @@
   <rect x="1" y="1" width="818" height="424" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
 
   <!-- Title & Subtitle -->
-  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">下水反臭排障剖面：50 mm 水封靠液柱静压隔绝立管沼气，干涸、浅水封与旁路是三大元凶</text>
+  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">下水反臭排查剖面：50 mm 水封靠液柱静压隔绝立管沼气，干涸、浅水封与旁路是三大元凶</text>
   <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">GB 50015-2019 规定存水弯水封深度 h ≥ 50 mm · 不破墙换 15 元硅胶防臭芯或补水滴油即可根治</text>
 
   <!-- LEFT PANEL: Normal U/P-Trap Cross Section -->
