@@ -1,0 +1,12 @@
+{
+  "prefix": "LIVE",
+  "stages": [
+    "看房合租与租约底线",
+    "不破墙的工位与微环境",
+    "水电网络与清洁化学",
+    "出租屋安全与搬家维护"
+  ],
+  "expected_articles": 12,
+  "min_chars": 2500,
+  "min_references": 4
+}
