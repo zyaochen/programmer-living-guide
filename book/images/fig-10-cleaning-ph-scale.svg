@@ -22,7 +22,7 @@
   <rect x="1" y="1" width="818" height="390" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
 
   <!-- Title & Subtitle -->
-  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">清洁化学 pH 1–14 对症标尺：酸溶水垢、中性酶解蛋白、碱皂化重油，酸与含氯 84 严禁混用</text>
+  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">家用清洁 pH 1–14 对症标尺：酸溶水垢、中性酶解蛋白、碱皂化重油，酸与含氯 84 严禁混用</text>
   <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">四样基础原料（洗洁精 · 柠檬酸 · 过碳酸钠 · 除霉啫喱）覆盖 95% 场景；勿将小苏打与白醋混用中和成盐水</text>
 
   <!-- pH 1-14 Gradient Scale Bar (x=24..796, width=772, 14 cells of ~55.14px) -->
@@ -103,12 +103,12 @@
   <text x="564" y="222" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#18181B">→ 皂化重油 / 氧化漂白杀霉</text>
   <text x="564" y="243" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B">• 油烟机/发黄白衣：过碳酸钠 50°C 泡</text>
   <text x="564" y="262" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B">• 硅胶黑霉：含氯除霉啫喱干涂静置</text>
-  <text x="564" y="282" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" fill="#B91C1C">禁：强碱避生铝 · 含氯禁混酸与氨水</text>
+  <text x="564" y="282" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" fill="#B91C1C">禁：强碱避生铝 · 含氯不碰酸与氨水</text>
 
   <!-- BOTTOM RED DANGER BANNER -->
   <rect x="24" y="312" width="772" height="62" rx="6" fill="#FEF2F2" stroke="#B91C1C" stroke-width="2"/>
   <rect x="36" y="325" width="78" height="36" rx="4" fill="#B91C1C"/>
-  <text x="75" y="348" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">生死红线</text>
+  <text x="75" y="348" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">混用禁忌</text>
 
   <text x="128" y="338" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">左酸（洁厕灵 HCl / 柠檬酸 / 白醋） × 右含氯 84（NaClO / 除霉啫喱） = 剧毒氯气 Cl₂</text>
   <text x="128" y="360" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#18181B">10 m³ 暗卫混入 50 mL 5% 84 即达 80.8 ppm（超 NIOSH IDLH 10 ppm 致命线 8 倍；10 mL 即达 16.2 ppm）</text>

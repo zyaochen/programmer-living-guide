@@ -82,7 +82,7 @@
 
   <!-- Bottom-left note card -->
   <rect x="30" y="328" width="238" height="54" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.2"/>
-  <text x="44" y="349" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#18181B">异常公摊排查阈值</text>
+  <text x="44" y="349" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#18181B">公摊偏高排查参考</text>
   <text x="44" y="369" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B">燃气热水器户 &gt; 150 kWh 需拉闸排查</text>
 
   <!-- Bottom-right summary box: 公摊差额 -->

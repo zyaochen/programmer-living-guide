@@ -15,7 +15,7 @@
   <rect x="1" y="1" width="818" height="410" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
 
   <!-- Title -->
-  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">门缝漏声物理对比：1% 空气缝隙如何废掉 30 dB 木门的隔声量</text>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">门缝漏声对比：1% 空气缝隙如何废掉 30 dB 木门的隔声量</text>
   <line x1="28" y1="46" x2="792" y2="46" stroke="#E4E4E7" stroke-width="1"/>
 
   <!-- ==================== TOP SECTION: 未封缝木门 ==================== -->

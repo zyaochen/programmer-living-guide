@@ -7,7 +7,7 @@
   <rect x="1" y="1" width="818" height="402" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
 
   <!-- Title & Subtitle -->
-  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">12 m² 关窗卧室 64–70 分钟即冲破 CO₂ 限值，留 2 cm 微缝可稳态压在红线附近</text>
+  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">12 m² 关窗卧室 64–70 分钟即冲破 CO₂ 限值，留 2 cm 微缝可稳在限值附近</text>
   <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">容积 V = 32.4 m³（2.7 m 层高）· 室外本底 C_out = 420 ppm · 静坐写代码呼出 G = 19 L/h/人（1.2 met）</text>
 
   <!-- Plot background zones -->
@@ -94,7 +94,7 @@
   <!-- Crossing Callout Box in clean bottom-right of green zone -->
   <path d="M 184 313 L 164 313 L 147 282" fill="none" stroke="#B91C1C" stroke-width="1.3" marker-end="url(#arrow-red)"/>
   <rect x="184" y="297" width="328" height="28" rx="4" fill="#FFFFFF" stroke="#FECACA" stroke-width="1.2"/>
-  <text x="194" y="315" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600" fill="#B91C1C">单人关窗 64–70 分钟冲破红线（两人仅 32 分钟）</text>
+  <text x="194" y="315" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600" fill="#B91C1C">单人关窗 64–70 分钟冲破限值（两人仅 32 分钟）</text>
 
   <!-- Right-side Series Labels (x=588..798) -->
   <!-- 2p -->

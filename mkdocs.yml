@@ -2,7 +2,7 @@
 # Local preview: pip install -r docs-site/requirements.txt && mkdocs serve
 site_name: 程序员的租房、合租与居家环境指南 · 公开笔记
 site_url: https://zyaochen.github.io/programmer-living-guide/notes/
-site_description: 面向租房与合租程序员的不破墙、可带走居家环境、水电网络、清洁化学与安全底线指南。
+site_description: 面向租房与合租程序员的实用居住指南，覆盖看房签约、窄桌工位、光声空气、水电网络、清洁与安全。
 repo_url: https://github.com/zyaochen/programmer-living-guide
 repo_name: zyaochen/programmer-living-guide
 edit_uri: blob/main/book/
@@ -75,10 +75,10 @@ extra:
   katex: true
   repo_prefix: "book"
   nav_stages:
-    看房合租与租约底线: 看房合租与租约底线
-    不破墙的工位与微环境: 不破墙的工位与微环境
-    水电网络与清洁化学: 水电网络与清洁化学
-    出租屋安全与搬家维护: 出租屋安全与搬家维护
+    看房签约与合租: 看房签约与合租
+    工位与居住环境: 工位与居住环境
+    水电网络与日常清洁: 水电网络与日常清洁
+    居家安全与搬家打理: 居家安全与搬家打理
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/zyaochen
