@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B45309"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F766E"/>
+    </marker>
+  </defs>
+
+  <!-- Crisp white card background -->
+  <rect x="1" y="1" width="818" height="398" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+
+  <!-- Title -->
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">合租总表与分表电量构成：520 kWh 总表如何拆出 120 kWh 公摊差额</text>
+  <line x1="28" y1="46" x2="792" y2="46" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Top node: 电网总表读数 -->
+  <rect x="200" y="58" width="420" height="50" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6"/>
+  <text x="410" y="80" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">电网总表读数：合计 520.0 kWh</text>
+  <text x="410" y="98" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">示例三档总电费 304.00 元（综合均价 0.5846 元/度）</text>
+
+  <!-- Branch connectors from top node -->
+  <line x1="410" y1="108" x2="410" y2="128" stroke="#1D4ED8" stroke-width="1.6"/>
+  <line x1="149" y1="128" x2="671" y2="128" stroke="#1D4ED8" stroke-width="1.6"/>
+  <line x1="149" y1="128" x2="149" y2="144" stroke="#0F766E" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+  <line x1="410" y1="128" x2="410" y2="144" stroke="#B45309" stroke-width="1.6" marker-end="url(#arr-amber)"/>
+  <line x1="671" y1="128" x2="671" y2="144" stroke="#B45309" stroke-width="1.6" marker-end="url(#arr-amber)"/>
+
+  <!-- Column 1: 卧室独立分表 -->
+  <rect x="30" y="150" width="238" height="142" rx="6" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.4"/>
+  <rect x="30" y="150" width="238" height="28" rx="5" fill="#0F766E"/>
+  <text x="149" y="169" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">卧室独立分表（个人直计）</text>
+
+  <!-- Roommate A bar -->
+  <text x="44" y="198" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#18181B">室友 A</text>
+  <rect x="92" y="187" width="96" height="12" rx="2" fill="#0F766E"/>
+  <text x="254" y="198" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#18181B">260 kWh</text>
+
+  <!-- Roommate B bar -->
+  <text x="44" y="222" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#18181B">室友 B</text>
+  <rect x="92" y="211" width="33" height="12" rx="2" fill="#14B8A6"/>
+  <text x="254" y="222" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#18181B">90 kWh</text>
+
+  <!-- Roommate C bar -->
+  <text x="44" y="246" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#18181B">室友 C</text>
+  <rect x="92" y="235" width="19" height="12" rx="2" fill="#5EEAD4"/>
+  <text x="254" y="246" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#18181B">50 kWh</text>
+
+  <line x1="44" y1="260" x2="254" y2="260" stroke="#99F6E4" stroke-width="1"/>
+  <text x="149" y="280" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#0F766E">合计 = 400.0 kWh（76.9%）</text>
+
+  <!-- Column 2: 公区常开与公用 -->
+  <rect x="290" y="150" width="240" height="142" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1.4"/>
+  <rect x="290" y="150" width="240" height="28" rx="5" fill="#B45309"/>
+  <text x="410" y="169" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">公区常开与公用电器</text>
+
+  <text x="304" y="200" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#18181B">• 冰箱（24 小时运行）</text>
+  <text x="304" y="222" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#18181B">• 热水器保温与洗澡加热</text>
+  <text x="304" y="244" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#18181B">• 光猫 + Wi-Fi 路由器</text>
+  <text x="304" y="266" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#18181B">• 客厅 / 厨卫照明与洗衣机</text>
+  <text x="304" y="283" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#71717A">三人合租常态约 80–150 kWh/月</text>
+
+  <!-- Column 3: 计量与线路损耗 -->
+  <rect x="552" y="150" width="238" height="142" rx="6" fill="#FAFAFA" stroke="#A1A1AA" stroke-width="1.4"/>
+  <rect x="552" y="150" width="238" height="28" rx="5" fill="#52525B"/>
+  <text x="671" y="169" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">计量与线路损耗</text>
+
+  <text x="566" y="200" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#18181B">• 分表电压线圈自身功耗</text>
+  <text x="578" y="218" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">（约 1–2 W / 只，全年常通）</text>
+  <text x="566" y="244" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#18181B">• 室内线路压降与接头损耗</text>
+  <text x="566" y="268" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#18181B">• 民用 2 级表 ±2% 允许误差</text>
+
+  <!-- Merge connectors from Col 2 and Col 3 into bottom 公摊差额 box -->
+  <line x1="410" y1="292" x2="410" y2="309" stroke="#B45309" stroke-width="1.6"/>
+  <line x1="671" y1="292" x2="671" y2="309" stroke="#B45309" stroke-width="1.6"/>
+  <line x1="410" y1="309" x2="671" y2="309" stroke="#B45309" stroke-width="1.6"/>
+  <line x1="540" y1="309" x2="540" y2="322" stroke="#B45309" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+
+  <!-- Bottom-left note card -->
+  <rect x="30" y="328" width="238" height="54" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.2"/>
+  <text x="44" y="349" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#18181B">异常公摊排查阈值</text>
+  <text x="44" y="369" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B">燃气热水器户 &gt; 150 kWh 需拉闸排查</text>
+
+  <!-- Bottom-right summary box: 公摊差额 -->
+  <rect x="290" y="328" width="500" height="54" rx="6" fill="#FFFBEB" stroke="#B45309" stroke-width="1.6"/>
+  <text x="540" y="350" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#B45309">公摊差额 = 520.0 − 400.0 = 120.0 kWh（三人平摊：每人 40.0 kWh）</text>
+  <text x="540" y="370" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">叠加公摊后三人归属总电量：A = 300 kWh · B = 130 kWh · C = 90 kWh</text>
+</svg>

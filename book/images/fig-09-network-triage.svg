@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="818" height="298" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+
+  <!-- Title & Subtitle -->
+  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">30 秒四步弱网排障：由近及远切分链路，精准定位 Wi-Fi、宽带、路由跳还是 DNS 的锅</text>
+  <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">按顺序在终端敲四条命令（Windows 对应 ping -n / tracert / nslookup），切忌上来盲目重启一切</text>
+
+  <!-- TOP PIPELINE (5 Nodes + 4 Labeled Arrows) -->
+  <!-- Node 1: PC -->
+  <rect x="24" y="76" width="84" height="48" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5"/>
+  <text x="66" y="98" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">你的电脑</text>
+  <text x="66" y="114" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#52525B" text-anchor="middle">终端起点</text>
+
+  <!-- Arrow 1 -->
+  <line x1="108" y1="100" x2="178" y2="100" stroke="#1D4ED8" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+  <rect x="116" y="78" width="56" height="18" rx="9" fill="#1D4ED8"/>
+  <text x="144" y="91" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1. ping</text>
+  <text x="144" y="116" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#1D4ED8" text-anchor="middle">查 Wi-Fi</text>
+
+  <!-- Node 2: Router / ONT -->
+  <rect x="184" y="76" width="110" height="48" rx="5" fill="#FAFAFA" stroke="#71717A" stroke-width="1.4"/>
+  <text x="239" y="97" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#18181B" text-anchor="middle">路由器 / 光猫</text>
+  <text x="239" y="114" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#52525B" text-anchor="middle">192.168.1.1</text>
+
+  <!-- Arrow 2 -->
+  <line x1="294" y1="100" x2="366" y2="100" stroke="#B45309" stroke-width="1.8" marker-end="url(#arrow-amber)"/>
+  <rect x="302" y="78" width="56" height="18" rx="9" fill="#B45309"/>
+  <text x="330" y="91" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2. ping</text>
+  <text x="330" y="116" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#B45309" text-anchor="middle">查宽带</text>
+
+  <!-- Node 3: ISP Public Net -->
+  <rect x="372" y="76" width="108" height="48" rx="5" fill="#FAFAFA" stroke="#71717A" stroke-width="1.4"/>
+  <text x="426" y="97" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#18181B" text-anchor="middle">运营商公网</text>
+  <text x="426" y="114" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#52525B" text-anchor="middle">223.5.5.5</text>
+
+  <!-- Arrow 3 -->
+  <line x1="480" y1="100" x2="552" y2="100" stroke="#B91C1C" stroke-width="1.8" marker-end="url(#arrow-red)"/>
+  <rect x="488" y="78" width="56" height="18" rx="9" fill="#B91C1C"/>
+  <text x="516" y="91" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">3. mtr</text>
+  <text x="516" y="116" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#B91C1C" text-anchor="middle">查路由跳</text>
+
+  <!-- Node 4: Routing & DNS -->
+  <rect x="558" y="76" width="84" height="48" rx="5" fill="#FAFAFA" stroke="#71717A" stroke-width="1.4"/>
+  <text x="600" y="97" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#18181B" text-anchor="middle">DNS 解析</text>
+  <text x="600" y="114" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#52525B" text-anchor="middle">域名→IP</text>
+
+  <!-- Arrow 4 -->
+  <line x1="642" y1="100" x2="706" y2="100" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arrow-green)"/>
+  <rect x="646" y="78" width="54" height="18" rx="9" fill="#0F766E"/>
+  <text x="673" y="91" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4. dig</text>
+  <text x="673" y="116" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#0F766E" text-anchor="middle">查 DNS</text>
+
+  <!-- Node 5: Target Service -->
+  <rect x="712" y="76" width="84" height="48" rx="5" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="754" y="98" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#0F766E" text-anchor="middle">目标服务</text>
+  <text x="754" y="114" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#52525B" text-anchor="middle">github.com</text>
+
+  <!-- Dashed drop lines from the 4 step arrows down to the 4 detail cards -->
+  <g stroke-dasharray="3,3" stroke-width="1.2">
+    <line x1="144" y1="122" x2="116" y2="146" stroke="#1D4ED8"/>
+    <line x1="330" y1="122" x2="312" y2="146" stroke="#B45309"/>
+    <line x1="516" y1="122" x2="508" y2="146" stroke="#B91C1C"/>
+    <line x1="673" y1="122" x2="704" y2="146" stroke="#0F766E"/>
+  </g>
+
+  <!-- 4 DETAIL CARDS (width=184, gap=12 -> 4*184+3*12=772, x=24..796) -->
+  <!-- Card 1 -->
+  <rect x="24" y="148" width="184" height="134" rx="5" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.3"/>
+  <text x="36" y="170" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#1D4ED8">1. ping 网关查 Wi-Fi</text>
+  <rect x="34" y="179" width="164" height="22" rx="3" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="41" y="194" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.2" fill="#18181B">ping -c 20 192.168.1.1</text>
+  <text x="36" y="218" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" fill="#B91C1C">异常：&gt;20 ms 或丢包 &gt;1%</text>
+  <text x="36" y="238" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#18181B">锅在本地无线链路：</text>
+  <text x="36" y="255" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.8" fill="#52525B">切 5G / 改 1·6·11 信道</text>
+  <text x="36" y="271" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.8" fill="#52525B">或拉扁平网线替代中继</text>
+
+  <!-- Card 2 -->
+  <rect x="220" y="148" width="184" height="134" rx="5" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.3"/>
+  <text x="232" y="170" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#B45309">2. ping 公共 IP 查宽带</text>
+  <rect x="230" y="179" width="164" height="22" rx="3" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1"/>
+  <text x="237" y="194" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.2" fill="#18181B">ping -c 20 223.5.5.5</text>
+  <text x="232" y="218" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" fill="#B91C1C">异常：步1 &lt;3 ms 此步高</text>
+  <text x="232" y="238" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#18181B">锅在出口到运营商：</text>
+  <text x="232" y="255" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.8" fill="#52525B">先查上行 Bufferbloat</text>
+  <text x="232" y="271" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.8" fill="#52525B">空载丢包查光猫 LOS 红灯</text>
+
+  <!-- Card 3 -->
+  <rect x="416" y="148" width="184" height="134" rx="5" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.3"/>
+  <text x="428" y="170" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#B91C1C">3. mtr 定位故障路由跳</text>
+  <rect x="426" y="179" width="164" height="22" rx="3" fill="#FFFFFF" stroke="#FECACA" stroke-width="1"/>
+  <text x="433" y="194" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.0" fill="#18181B">mtr -rwzc 30 223.5.5.5</text>
+  <text x="428" y="218" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" fill="#B91C1C">异常：第2跳炸 vs 末端炸</text>
+  <text x="428" y="238" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#18181B">切分屋内与跨网责任：</text>
+  <text x="428" y="255" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.8" fill="#52525B">第2跳炸→光猫过热/入户线</text>
+  <text x="428" y="271" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.8" fill="#52525B">末端炸→跨省/出海路由波动</text>
+
+  <!-- Card 4 -->
+  <rect x="612" y="148" width="184" height="134" rx="5" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.3"/>
+  <text x="624" y="170" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#0F766E">4. dig 查慢解析/劫持</text>
+  <rect x="622" y="179" width="164" height="22" rx="3" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1"/>
+  <text x="629" y="194" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.0" fill="#18181B">dig @223.5.5.5 github.com</text>
+  <text x="624" y="218" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" fill="#B91C1C">异常：默认 &gt;200 ms</text>
+  <text x="624" y="238" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#18181B">对比默认 vs 公共 DNS：</text>
+  <text x="624" y="255" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.8" fill="#52525B">默认慢或返广告 IP 时</text>
+  <text x="624" y="271" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.8" fill="#52525B">换公共 DNS 或开启 DoH/DoT</text>
+</svg>
