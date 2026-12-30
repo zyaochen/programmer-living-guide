@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 366" width="820" height="366">
+  <rect x="1" y="1" width="818" height="364" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+
+  <!-- Title & Subtitle -->
+  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">2.4 GHz 频谱只有 1 / 6 / 11 三条不重叠车道，选 3 或 8 会同时与两条主流信道硬撞</text>
+  <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">频段 2400–2483.5 MHz · 相邻信道中心间隔仅 5 MHz（f_c = 2407 + 5k），单条 802.11 信道宽 20 MHz（DSSS 22 MHz）</text>
+
+  <!-- Legend -->
+  <rect x="24" y="68" width="14" height="10" rx="2" fill="#0F766E" fill-opacity="0.2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="44" y="77" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" fill="#0F766E">干净不重叠信道：1 / 6 / 11（中心间隔 25 MHz）</text>
+  <rect x="330" y="68" width="14" height="10" rx="2" fill="#B91C1C" fill-opacity="0.18" stroke="#B91C1C" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <text x="350" y="77" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" fill="#B91C1C">邻频重叠干扰信道：3 / 8（听不懂前导码直接撞包）</text>
+
+  <!-- Spectrum Scale: x(f) = 52 + (f - 2400) * 8.5, baseline y = 228 -->
+  <rect x="52" y="92" width="714" height="136" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Green Non-Overlapping Arches: Ch 1 (2412: 69..239), Ch 6 (2437: 281.5..451.5), Ch 11 (2462: 494..664) -->
+  <path d="M 69 228 C 82 228, 92 114, 114 114 L 194 114 C 216 114, 226 228, 239 228 Z"
+        fill="#0F766E" fill-opacity="0.14" stroke="#0F766E" stroke-width="2.4"/>
+  <path d="M 281.5 228 C 294.5 228, 304.5 114, 326.5 114 L 406.5 114 C 428.5 114, 438.5 228, 451.5 228 Z"
+        fill="#0F766E" fill-opacity="0.14" stroke="#0F766E" stroke-width="2.4"/>
+  <path d="M 494 228 C 507 228, 517 114, 539 114 L 619 114 C 641 114, 651 228, 664 228 Z"
+        fill="#0F766E" fill-opacity="0.14" stroke="#0F766E" stroke-width="2.4"/>
+
+  <!-- Red Overlapping Interfering Arches: Ch 3 (2422: 154..324), Ch 8 (2447: 366.5..536.5) -->
+  <path d="M 154 228 C 167 228, 177 152, 199 152 L 279 152 C 301 152, 311 228, 324 228 Z"
+        fill="#B91C1C" fill-opacity="0.15" stroke="#B91C1C" stroke-width="2.0" stroke-dasharray="5,3"/>
+  <path d="M 366.5 228 C 379.5 228, 389.5 152, 411.5 152 L 491.5 152 C 513.5 152, 523.5 228, 536.5 228 Z"
+        fill="#B91C1C" fill-opacity="0.15" stroke="#B91C1C" stroke-width="2.0" stroke-dasharray="5,3"/>
+
+  <!-- Labels for Ch 1, 6, 11 (centered cleanly inside flat top) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <text x="154" y="108" font-size="12.5" font-weight="700" fill="#0F766E">Ch 1（2412 MHz）</text>
+    <text x="366.5" y="108" font-size="12.5" font-weight="700" fill="#0F766E">Ch 6（2437 MHz）</text>
+    <text x="579" y="108" font-size="12.5" font-weight="700" fill="#0F766E">Ch 11（2462 MHz）</text>
+
+    <text x="154" y="136" font-size="10.5" font-weight="600" fill="#0F766E">20 MHz 干净</text>
+    <text x="366.5" y="136" font-size="10.5" font-weight="600" fill="#0F766E">20 MHz 干净</text>
+    <text x="579" y="136" font-size="10.5" font-weight="600" fill="#0F766E">20 MHz 干净</text>
+  </g>
+
+  <!-- Crisp badge cards for Ch 3 & Ch 8 so green curves never cross through text -->
+  <rect x="195" y="160" width="90" height="52" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#FECACA" stroke-width="1"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <text x="240" y="176" font-size="11.5" font-weight="700" fill="#B91C1C">Ch 3 (2422)</text>
+    <text x="240" y="191" font-size="10" fill="#B91C1C">压 Ch1 10MHz</text>
+    <text x="240" y="205" font-size="10" fill="#B91C1C">+ 压 Ch6 5MHz</text>
+  </g>
+
+  <rect x="407" y="160" width="90" height="52" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#FECACA" stroke-width="1"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <text x="452" y="176" font-size="11.5" font-weight="700" fill="#B91C1C">Ch 8 (2447)</text>
+    <text x="452" y="191" font-size="10" fill="#B91C1C">压 Ch6 10MHz</text>
+    <text x="452" y="205" font-size="10" fill="#B91C1C">+ 压 Ch11 5MHz</text>
+  </g>
+
+  <!-- Axis Line & Channel Ticks -->
+  <line x1="52" y1="228" x2="766" y2="228" stroke="#52525B" stroke-width="1.4"/>
+  <g font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#52525B" text-anchor="middle">
+    <line x1="52" y1="228" x2="52" y2="234" stroke="#52525B"/>
+    <text x="52" y="246">2400</text>
+
+    <line x1="154" y1="228" x2="154" y2="235" stroke="#0F766E" stroke-width="1.6"/>
+    <text x="154" y="248" fill="#0F766E" font-weight="700">1 (2412)</text>
+
+    <line x1="239" y1="228" x2="239" y2="235" stroke="#B91C1C" stroke-width="1.4"/>
+    <text x="239" y="248" fill="#B91C1C">3 (2422)</text>
+
+    <line x1="366.5" y1="228" x2="366.5" y2="235" stroke="#0F766E" stroke-width="1.6"/>
+    <text x="366.5" y="248" fill="#0F766E" font-weight="700">6 (2437)</text>
+
+    <line x1="451.5" y1="228" x2="451.5" y2="235" stroke="#B91C1C" stroke-width="1.4"/>
+    <text x="451.5" y="248" fill="#B91C1C">8 (2447)</text>
+
+    <line x1="579" y1="228" x2="579" y2="235" stroke="#0F766E" stroke-width="1.6"/>
+    <text x="579" y="248" fill="#0F766E" font-weight="700">11 (2462)</text>
+
+    <line x1="664" y1="228" x2="664" y2="234" stroke="#71717A"/>
+    <text x="664" y="248" fill="#71717A">13 (2472)</text>
+
+    <line x1="762" y1="228" x2="762" y2="234" stroke="#52525B"/>
+    <text x="762" y="246">2483.5 MHz</text>
+  </g>
+
+  <!-- External Interference Band -->
+  <rect x="69" y="264" width="663" height="28" rx="4" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.1" stroke-dasharray="4,2"/>
+  <text x="82" y="282" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#B45309">外部干扰：蓝牙跳频 2402–2480 MHz 全段扫频</text>
+
+  <rect x="434" y="267" width="268" height="22" rx="3" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+  <text x="568" y="282" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#B91C1C" text-anchor="middle">微波炉磁控管泄漏 2450 MHz（砸在 Ch 6–11）</text>
+
+  <!-- Bottom Action Bar -->
+  <rect x="24" y="306" width="772" height="44" rx="5" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+  <text x="38" y="324" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">出租屋无线调优底线：2.4 GHz 只选 1 / 6 / 11 且锁定 20 MHz 频宽（禁止在公寓楼开 40 MHz）；</text>
+  <text x="38" y="342" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">路由器关闭「双频合一」，笔记本与手机固定连 5 GHz（Ch 36–48 / 149–165），哪怕少一两格依然远胜满格 2.4 GHz。</text>
+</svg>

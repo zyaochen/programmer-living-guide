@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 426" width="820" height="426">
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#71717A"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="818" height="424" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+
+  <!-- Title & Subtitle -->
+  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">出租屋配电箱树状拓扑：合租两间卧室共用一路 C16 时，大功率叠加触发热脱扣跳闸</text>
+  <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">220 V 单相市电 · GB/T 10963.1 C 型断路器：不脱扣 I_nt = 1.13 I_n（1h 不跳）· 必脱扣 I_t = 1.45 I_n（1h 内必跳）</text>
+
+  <!-- Root: Main Breaker -->
+  <rect x="234" y="70" width="352" height="50" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5"/>
+  <text x="410" y="92" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#1D4ED8" text-anchor="middle">进户总开：C32（7040 W）或 C40（8800 W）</text>
+  <text x="410" y="110" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B" text-anchor="middle">电磁瞬时防短路脱扣：5 I_n – 10 I_n（&lt; 0.1 s 切断）</text>
+
+  <!-- Tree Bus Lines -->
+  <line x1="410" y1="120" x2="410" y2="140" stroke="#71717A" stroke-width="1.5"/>
+  <line x1="94" y1="140" x2="726" y2="140" stroke="#71717A" stroke-width="1.5"/>
+  <line x1="94" y1="140" x2="94" y2="156" stroke="#71717A" stroke-width="1.4" marker-end="url(#arrow-gray)"/>
+  <line x1="252" y1="140" x2="252" y2="156" stroke="#B91C1C" stroke-width="1.8" marker-end="url(#arrow-red)"/>
+  <line x1="410" y1="140" x2="410" y2="156" stroke="#71717A" stroke-width="1.4" marker-end="url(#arrow-gray)"/>
+  <line x1="568" y1="140" x2="568" y2="156" stroke="#71717A" stroke-width="1.4" marker-end="url(#arrow-gray)"/>
+  <line x1="726" y1="140" x2="726" y2="156" stroke="#71717A" stroke-width="1.4" marker-end="url(#arrow-gray)"/>
+
+  <!-- 5 Branch MCB Cards (width=140, gap=18) -->
+  <!-- 1. Lighting C10 -->
+  <rect x="24" y="160" width="140" height="76" rx="5" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.2"/>
+  <text x="94" y="182" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#18181B" text-anchor="middle">照明 C10</text>
+  <text x="94" y="202" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#52525B" text-anchor="middle">上限 2200 W</text>
+  <text x="94" y="222" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#71717A" text-anchor="middle">电线 1.5 mm²</text>
+
+  <!-- 2. General Outlets C16 (Highlighted) -->
+  <rect x="182" y="160" width="140" height="76" rx="5" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.8"/>
+  <text x="252" y="182" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C" text-anchor="middle">普通插座 C16</text>
+  <text x="252" y="202" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#B91C1C" text-anchor="middle">上限 3520 W</text>
+  <text x="252" y="222" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B" text-anchor="middle">电线 2.5 mm²</text>
+
+  <!-- 3. Kitchen / Bath RCBO -->
+  <rect x="340" y="160" width="140" height="76" rx="5" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.3"/>
+  <text x="410" y="182" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#0F766E" text-anchor="middle">厨卫 C16 / C20</text>
+  <text x="410" y="202" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" fill="#0F766E" text-anchor="middle">带漏保 RCBO</text>
+  <text x="410" y="222" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B" text-anchor="middle">电线 2.5–4 mm²</text>
+
+  <!-- 4. Living AC C20 -->
+  <rect x="498" y="160" width="140" height="76" rx="5" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.2"/>
+  <text x="568" y="182" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#18181B" text-anchor="middle">客厅空调 C20</text>
+  <text x="568" y="202" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#52525B" text-anchor="middle">上限 4400 W</text>
+  <text x="568" y="222" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#71717A" text-anchor="middle">电线 4 mm²</text>
+
+  <!-- 5. Bedroom AC C16-20 -->
+  <rect x="656" y="160" width="140" height="76" rx="5" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.2"/>
+  <text x="726" y="182" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#18181B" text-anchor="middle">卧室空调 C16–20</text>
+  <text x="726" y="202" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#52525B" text-anchor="middle">3520–4400 W</text>
+  <text x="726" y="222" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#71717A" text-anchor="middle">电线 2.5–4 mm²</text>
+
+  <!-- Sub-branches from C16 Outlets to 2 Shared Bedrooms -->
+  <line x1="252" y1="236" x2="252" y2="254" stroke="#B91C1C" stroke-width="1.6"/>
+  <line x1="130" y1="254" x2="358" y2="254" stroke="#B91C1C" stroke-width="1.6"/>
+  <line x1="130" y1="254" x2="130" y2="270" stroke="#B91C1C" stroke-width="1.6" marker-end="url(#arrow-red)"/>
+  <line x1="358" y1="254" x2="358" y2="270" stroke="#B91C1C" stroke-width="1.6" marker-end="url(#arrow-red)"/>
+
+  <!-- Bedroom 1 -->
+  <rect x="24" y="274" width="212" height="76" rx="5" fill="#FFFBEB" stroke="#B45309" stroke-width="1.3"/>
+  <text x="38" y="295" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#B45309">你的卧室墙插</text>
+  <text x="38" y="316" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#18181B">吹风机 1800 W + 主机 400 W</text>
+  <text x="38" y="336" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#52525B">小计：2200 W（10.00 A）</text>
+
+  <!-- Plus sign -->
+  <circle cx="249" cy="312" r="10" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.2"/>
+  <text x="249" y="316" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#B91C1C" text-anchor="middle">+</text>
+
+  <!-- Bedroom 2 -->
+  <rect x="262" y="274" width="192" height="76" rx="5" fill="#FFFBEB" stroke="#B45309" stroke-width="1.3"/>
+  <text x="276" y="295" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#B45309">室友卧室墙插（同路）</text>
+  <text x="276" y="316" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#18181B">电暖器 2000 W</text>
+  <text x="276" y="336" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#52525B">小计：2000 W（9.09 A）</text>
+
+  <!-- Arrow to Overload Alert Card -->
+  <line x1="454" y1="312" x2="478" y2="312" stroke="#B91C1C" stroke-width="1.8" marker-end="url(#arrow-red)"/>
+
+  <!-- Overload Trip Verdict Card -->
+  <rect x="484" y="264" width="312" height="90" rx="5" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.8"/>
+  <text x="498" y="286" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">共用 C16 回路热脱扣跳闸核算</text>
+  <text x="498" y="307" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#18181B">合计 4200 W = 19.09 A（1.19 I_n）</text>
+  <text x="498" y="326" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#B91C1C">越过 1.13 I_n 红线 → 进入热脱扣区，几分钟后跳闸</text>
+  <text x="498" y="344" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B">若再开 1500 W 水壶 = 5300 W (1.51 I_n) 必跳</text>
+
+  <!-- Bottom 10A Strip Fire Hazard Note -->
+  <rect x="24" y="366" width="772" height="44" rx="5" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.2"/>
+  <text x="38" y="384" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#B45309">隐蔽火灾红线：1800 W 水壶 + 1500 W 取暖器同插 10 A 插排 = 3300 W（15.00 A），已超插排额定值 50% 过热熔壳；</text>
+  <text x="38" y="402" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">但墙面上游 C16 空开看到 15 A &lt; 16 A 根本不会跳闸保护 —— 大功率加热电器必须直插墙插，绝不共用 10 A 插排。</text>
+</svg>

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 404" width="820" height="404">
+  <defs>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="818" height="402" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+
+  <!-- Title & Subtitle -->
+  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">12 m² 关窗卧室 64–70 分钟即冲破 CO₂ 限值，留 2 cm 微缝可稳态压在红线附近</text>
+  <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">容积 V = 32.4 m³（2.7 m 层高）· 室外本底 C_out = 420 ppm · 静坐写代码呼出 G = 19 L/h/人（1.2 met）</text>
+
+  <!-- Plot background zones -->
+  <rect x="76" y="84" width="500" height="191" fill="#FEF2F2" fill-opacity="0.32"/>
+  <rect x="76" y="275" width="500" height="60" fill="#F0FDFA" fill-opacity="0.65"/>
+
+  <!-- Horizontal Grid Lines -->
+  <g stroke="#E4E4E7" stroke-width="1">
+    <line x1="76" y1="95" x2="576" y2="95"/>
+    <line x1="76" y1="155" x2="576" y2="155"/>
+    <line x1="76" y1="215" x2="576" y2="215"/>
+    <line x1="76" y1="335" x2="576" y2="335" stroke="#A1A1AA" stroke-width="1.2"/>
+  </g>
+  <!-- Vertical Grid Lines (0..8h, step 62.5px) -->
+  <g stroke="#F4F4F5" stroke-width="1">
+    <line x1="138.5" y1="84" x2="138.5" y2="335"/>
+    <line x1="201" y1="84" x2="201" y2="335"/>
+    <line x1="263.5" y1="84" x2="263.5" y2="335"/>
+    <line x1="326" y1="84" x2="326" y2="335"/>
+    <line x1="388.5" y1="84" x2="388.5" y2="335"/>
+    <line x1="451" y1="84" x2="451" y2="335"/>
+    <line x1="513.5" y1="84" x2="513.5" y2="335"/>
+    <line x1="576" y1="84" x2="576" y2="335"/>
+  </g>
+  <!-- Y axis -->
+  <line x1="76" y1="84" x2="76" y2="335" stroke="#A1A1AA" stroke-width="1.2"/>
+
+  <!-- Y Axis Labels -->
+  <g font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#52525B" text-anchor="end">
+    <text x="68" y="99">4000</text>
+    <text x="68" y="159">3000</text>
+    <text x="68" y="219">2000</text>
+    <text x="68" y="279" fill="#B91C1C" font-weight="700">1000</text>
+    <text x="68" y="313" font-size="10" fill="#71717A">420</text>
+    <text x="68" y="339">0</text>
+  </g>
+  <text x="24" y="76" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B">CO₂ (ppm)</text>
+
+  <!-- X Axis Labels -->
+  <g font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#52525B" text-anchor="middle">
+    <text x="76" y="352">0</text>
+    <text x="138.5" y="352">1</text>
+    <text x="201" y="352">2</text>
+    <text x="263.5" y="352">3</text>
+    <text x="326" y="352">4</text>
+    <text x="388.5" y="352">5</text>
+    <text x="451" y="352">6</text>
+    <text x="513.5" y="352">7</text>
+    <text x="576" y="352">8</text>
+  </g>
+  <text x="326" y="370" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B" text-anchor="middle">关窗停留时间（小时）</text>
+
+  <!-- GB/T 18883 1000 ppm Threshold Line -->
+  <line x1="76" y1="275" x2="576" y2="275" stroke="#B91C1C" stroke-width="1.6" stroke-dasharray="6,4"/>
+
+  <!-- Exact Mathematical CO2 Curves (V=32.4, C_out=420) -->
+  <!-- 2p, old closed (ACH=0.30, G=38 L/h): ends 3975 ppm -->
+  <polyline fill="none" stroke="#991B1B" stroke-width="2.2" stroke-dasharray="6,3" stroke-linecap="round" stroke-linejoin="round"
+    points="76.0,309.8 107.2,277.1 138.5,249.0 169.8,224.8 201.0,204.0 232.2,186.0 263.5,170.6 294.8,157.3 326.0,145.9 357.2,136.0 388.5,127.6 419.8,120.3 451.0,114.0 482.2,108.6 513.5,104.0 544.8,100.0 576.0,96.5"/>
+
+  <!-- 1p, sealed uPVC (ACH=0.15, G=19 L/h): ends 3152 ppm -->
+  <polyline fill="none" stroke="#B91C1C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"
+    points="76.0,309.8 107.2,292.9 138.5,277.1 169.8,262.5 201.0,249.0 232.2,236.4 263.5,224.8 294.8,214.0 326.0,204.0 357.2,194.7 388.5,186.0 419.8,178.0 451.0,170.6 482.2,163.7 513.5,157.3 544.8,151.4 576.0,145.9"/>
+
+  <!-- 1p, old closed (ACH=0.30, G=19 L/h): ends 2197 ppm -->
+  <polyline fill="none" stroke="#B45309" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"
+    points="76.0,309.8 107.2,293.5 138.5,279.4 169.8,267.3 201.0,256.9 232.2,247.9 263.5,240.2 294.8,233.6 326.0,227.8 357.2,222.9 388.5,218.7 419.8,215.0 451.0,211.9 482.2,209.2 513.5,206.9 544.8,204.9 576.0,203.2"/>
+
+  <!-- 1p, 2cm gap (ACH=1.00, G=19 L/h): steady ~1006 ppm -->
+  <polyline fill="none" stroke="#0F766E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"
+    points="76.0,309.8 107.2,296.0 138.5,287.6 169.8,282.5 201.0,279.4 232.2,277.5 263.5,276.4 294.8,275.7 326.0,275.3 357.2,275.0 388.5,274.9 419.8,274.8 451.0,274.7 482.2,274.7 513.5,274.6 544.8,274.6 576.0,274.6"/>
+
+  <!-- Endpoint Dots -->
+  <circle cx="576" cy="96.5" r="4" fill="#991B1B"/>
+  <circle cx="576" cy="145.9" r="4" fill="#B91C1C"/>
+  <circle cx="576" cy="203.2" r="4" fill="#B45309"/>
+  <circle cx="576" cy="274.6" r="4" fill="#0F766E"/>
+
+  <!-- Crossing 1000 ppm Dots -->
+  <circle cx="109.5" cy="275" r="3.5" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+  <circle cx="142.9" cy="275" r="3.8" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+  <circle cx="149.3" cy="275" r="3.8" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+
+  <!-- Crossing Callout Box in clean bottom-right of green zone -->
+  <path d="M 184 313 L 164 313 L 147 282" fill="none" stroke="#B91C1C" stroke-width="1.3" marker-end="url(#arrow-red)"/>
+  <rect x="184" y="297" width="328" height="28" rx="4" fill="#FFFFFF" stroke="#FECACA" stroke-width="1.2"/>
+  <text x="194" y="315" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600" fill="#B91C1C">单人关窗 64–70 分钟冲破红线（两人仅 32 分钟）</text>
+
+  <!-- Right-side Series Labels (x=588..798) -->
+  <!-- 2p -->
+  <text x="590" y="94" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#991B1B">两人关窗 · 3975 ppm</text>
+  <text x="590" y="110" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#52525B">ACH=0.30 · 2人 (38 L/h)</text>
+
+  <!-- 1p sealed -->
+  <text x="590" y="143" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#B91C1C">极严密关窗 · 3152 ppm</text>
+  <text x="590" y="159" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#52525B">ACH=0.15 · 塑钢/密封条</text>
+
+  <!-- 1p old -->
+  <text x="590" y="200" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#B45309">普通老窗关紧 · 2197 ppm</text>
+  <text x="590" y="216" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#52525B">ACH=0.30 · 稳态 2375 ppm</text>
+
+  <!-- 1000 ppm Threshold Badge -->
+  <rect x="588" y="246" width="206" height="24" rx="4" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+  <text x="596" y="262" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#B91C1C">GB/T 18883 限值 1000 ppm</text>
+
+  <!-- 1p 2cm gap -->
+  <line x1="579" y1="276" x2="588" y2="294" stroke="#0F766E" stroke-width="1.2"/>
+  <text x="590" y="294" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#0F766E">留 2 cm 微缝 · ~1006 ppm</text>
+  <text x="590" y="310" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#52525B">ACH=1.00 · 低冷暖损耗</text>
+
+  <!-- Bottom Note -->
+  <text x="24" y="392" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B">注：>1500 ppm 空气闷浊专注度下降；>2500 ppm 复杂决策明显变差。紧闭开空调时可每 2 小时强对流 5–10 分钟降至 602–1106 ppm。</text>
+</svg>

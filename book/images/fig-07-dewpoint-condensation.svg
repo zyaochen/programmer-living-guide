@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 388" width="820" height="388">
+  <defs>
+    <linearGradient id="tempGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DBEAFE"/>
+      <stop offset="55%" stop-color="#FEF3C7"/>
+      <stop offset="76%" stop-color="#FECACA"/>
+      <stop offset="100%" stop-color="#D4D4D8"/>
+    </linearGradient>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="818" height="386" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+
+  <!-- Title & Subtitle -->
+  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">室内暖湿空气遇外墙冷桥跌破露点即结露生霉，压回 40%–60% RH 可大幅拓宽安全温差</text>
+  <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">梅雨季典型工况剖面（Magnus 露点公式）：室内 26.0°C / 75% RH 时露点高达 21.23°C，与室温仅隔 4.77°C</text>
+
+  <!-- Cross Section Container -->
+  <!-- 1. Indoor Room -->
+  <rect x="24" y="72" width="262" height="176" rx="5" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.3"/>
+  <text x="40" y="96" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#1D4ED8">室内卧室空间（暖湿空气）</text>
+
+  <rect x="40" y="110" width="230" height="46" rx="4" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="52" y="129" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#18181B">T_air = 26.0°C · RH = 75%</text>
+  <text x="52" y="147" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B">水蒸气含量高，安全温差仅 4.77°C</text>
+
+  <rect x="40" y="168" width="230" height="36" rx="4" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.1"/>
+  <text x="52" y="191" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#B45309">露点温度 T_dew = 21.23°C</text>
+
+  <!-- Warm air flow arrows -->
+  <line x1="56" y1="224" x2="256" y2="224" stroke="#1D4ED8" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#arrow-blue)"/>
+  <text x="155" y="239" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#1D4ED8" text-anchor="middle">暖湿水汽持续扩散渗透</text>
+
+  <!-- 2. Wardrobe against wall -->
+  <rect x="294" y="72" width="154" height="176" rx="4" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1.3"/>
+  <line x1="371" y1="72" x2="371" y2="248" stroke="#D4D4D8" stroke-width="1"/>
+  <circle cx="361" cy="160" r="3" fill="#71717A"/>
+  <circle cx="381" cy="160" r="3" fill="#71717A"/>
+  <rect x="306" y="88" width="130" height="48" rx="4" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="371" y="108" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#18181B" text-anchor="middle">紧贴墙的衣柜</text>
+  <text x="371" y="126" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B" text-anchor="middle">遮挡暖空气对流</text>
+  <text x="371" y="218" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B" text-anchor="middle">柜后形成冷空气死角</text>
+  <text x="371" y="235" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#71717A" text-anchor="middle">温度比室温低 4–6°C</text>
+
+  <!-- 3. Stagnant Cold Gap & Condensation Line -->
+  <rect x="448" y="72" width="66" height="176" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+  <text x="481" y="98" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#B91C1C" text-anchor="middle">死角滞留</text>
+  <text x="481" y="116" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#B91C1C" text-anchor="middle">表面挂水</text>
+
+  <!-- Condensation droplets on inner wall face (x=514) -->
+  <g fill="#2563EB" fill-opacity="0.75">
+    <path d="M 510 132 C 510 132 505 139 505 142 A 5 5 0 0 0 515 142 C 515 139 510 132 510 132 Z"/>
+    <path d="M 508 164 C 508 164 503 171 503 174 A 5 5 0 0 0 513 174 C 513 171 508 164 508 164 Z"/>
+    <path d="M 510 198 C 510 198 505 205 505 208 A 5 5 0 0 0 515 208 C 515 205 510 198 510 198 Z"/>
+  </g>
+  <!-- Mold spots near corner -->
+  <g fill="#3F3F46" fill-opacity="0.7">
+    <circle cx="508" cy="228" r="3.5"/>
+    <circle cx="501" cy="235" r="2.8"/>
+    <circle cx="510" cy="238" r="4"/>
+    <circle cx="496" cy="242" r="2.2"/>
+  </g>
+
+  <!-- 4. Exterior Uninsulated North Wall (Cold Bridge) -->
+  <rect x="514" y="72" width="72" height="176" fill="#E4E4E7" stroke="#71717A" stroke-width="1.4"/>
+  <!-- Highlight cold inner surface -->
+  <line x1="514" y1="73" x2="514" y2="247" stroke="#B91C1C" stroke-width="3"/>
+  <text x="550" y="132" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#18181B" text-anchor="middle">无保温</text>
+  <text x="550" y="150" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#18181B" text-anchor="middle">北向外墙</text>
+  <text x="550" y="170" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B" text-anchor="middle">（冷桥）</text>
+  <text x="550" y="218" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#B91C1C" text-anchor="middle">21.0°C</text>
+  <text x="550" y="234" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#52525B" text-anchor="middle">墙角内表</text>
+
+  <!-- 5. Condensation Verdict Box -->
+  <line x1="586" y1="158" x2="604" y2="158" stroke="#B91C1C" stroke-width="1.5" marker-end="url(#arrow-red)"/>
+  <rect x="608" y="72" width="188" height="176" rx="5" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.4"/>
+  <text x="622" y="96" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#B91C1C">墙角表面直接结露</text>
+  <text x="622" y="122" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#18181B">T_wall = 21.0°C</text>
+  <text x="622" y="142" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#B91C1C">&lt; T_dew (21.23°C)</text>
+  <line x1="622" y1="156" x2="782" y2="156" stroke="#FECACA" stroke-width="1"/>
+  <text x="622" y="176" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#18181B">• 水汽在冷面凝成液膜</text>
+  <text x="622" y="198" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#18181B">• &gt;65% RH 加速吸湿</text>
+  <text x="622" y="220" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#B91C1C">• 48 小时内黑霉萌发</text>
+
+  <!-- Temperature Gradient Strip -->
+  <rect x="24" y="258" width="562" height="24" rx="4" fill="url(#tempGrad)" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="36" y="274" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#1D4ED8">室内 26.0°C</text>
+  <text x="315" y="274" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#B45309" text-anchor="middle">露点线 21.23°C</text>
+  <text x="574" y="274" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#B91C1C" text-anchor="end">冷桥内表 ≤21.0°C</text>
+  <rect x="608" y="258" width="188" height="24" rx="4" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+  <text x="702" y="274" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" fill="#B45309" text-anchor="middle">回南天 85% RH 温差仅 2.72°C</text>
+
+  <!-- Bottom Solution Cards -->
+  <rect x="24" y="296" width="440" height="74" rx="5" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.3"/>
+  <text x="38" y="318" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#0F766E">舒适防霉目标区：40%–60% RH（除湿压至 50% RH 效果立现）</text>
+  <text x="38" y="339" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#18181B">室温 26.0°C、RH 降至 50% 时，露点 T_dew 骤跌至 14.78°C</text>
+  <text x="38" y="358" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">安全温差扩大至 11.22°C → 同样 21.0°C 的北墙角落完全干燥不结露</text>
+
+  <rect x="478" y="296" width="318" height="74" rx="5" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.2"/>
+  <text x="492" y="318" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#18181B">不破墙低成本防霉两步</text>
+  <text x="492" y="339" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#18181B">1. 家具离北向外墙留 5–8 cm 空气缝（抬温 1–2°C）</text>
+  <text x="492" y="358" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">2. 回南天闭南窗 + 空调除湿或压缩机除湿机（12–20 L）</text>
+</svg>

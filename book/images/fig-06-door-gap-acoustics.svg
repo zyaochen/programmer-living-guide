@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 412" width="820" height="412">
+  <defs>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#71717A"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F766E"/>
+    </marker>
+  </defs>
+
+  <!-- Crisp white card background -->
+  <rect x="1" y="1" width="818" height="410" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+
+  <!-- Title -->
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">门缝漏声物理对比：1% 空气缝隙如何废掉 30 dB 木门的隔声量</text>
+  <line x1="28" y1="46" x2="792" y2="46" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- ==================== TOP SECTION: 未封缝木门 ==================== -->
+  <rect x="24" y="58" width="772" height="164" rx="6" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.3"/>
+  <text x="38" y="79" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">未封缝木门（侧剖面）：门板 30 dB，门底 1 cm + 框缝占总面积 1%（160 cm²）</text>
+
+  <!-- Acoustic viewport top -->
+  <rect x="36" y="88" width="440" height="122" rx="5" fill="#FFFFFF" stroke="#FECACA" stroke-width="1"/>
+  <!-- Zone labels -->
+  <text x="116" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#52525B">走廊 / 客厅声源</text>
+  <text x="394" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#18181B">卧室室内</text>
+
+  <!-- Floor line -->
+  <line x1="46" y1="190" x2="466" y2="190" stroke="#52525B" stroke-width="2"/>
+  <!-- Top lintel / frame -->
+  <rect x="224" y="88" width="44" height="11" fill="#D4D4D8" stroke="#71717A" stroke-width="1"/>
+
+  <!-- Door panel (leaves visible 1 cm gap at bottom y=172..190 and thin top gap y=99..104) -->
+  <rect x="229" y="104" width="34" height="68" rx="1" fill="#F4F4F5" stroke="#52525B" stroke-width="1.6"/>
+  <!-- Wavy acoustic foam stuck on door face (illustrating it doesn't stop the gap) -->
+  <path d="M 263 110 L 269 114 L 263 118 L 269 122 L 263 126 L 269 130 L 263 134 L 269 138 L 263 142 L 269 146 L 263 150 L 269 154 L 263 158 L 269 162 L 263 166" fill="none" stroke="#A1A1AA" stroke-width="1.6"/>
+  <text x="246" y="135" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="700" fill="#18181B">门板</text>
+  <text x="246" y="149" text-anchor="middle" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#52525B">30dB</text>
+
+  <!-- Sound source arcs on left -->
+  <g fill="none" stroke="#B91C1C" stroke-width="1.8" stroke-linecap="round">
+    <path d="M 74 130 A 14 14 0 0 1 74 158"/>
+    <path d="M 86 122 A 24 24 0 0 1 86 166"/>
+    <path d="M 98 114 A 34 34 0 0 1 98 174"/>
+  </g>
+
+  <!-- Upper wave hitting door -> tiny transmission (< 9%) -->
+  <line x1="126" y1="134" x2="220" y2="134" stroke="#71717A" stroke-width="1.6" marker-end="url(#arr-slate)"/>
+  <line x1="273" y1="134" x2="322" y2="134" stroke="#A1A1AA" stroke-width="1.3" stroke-dasharray="3 3" marker-end="url(#arr-slate)"/>
+  <text x="330" y="131" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#52525B">穿透 &lt; 9% 声能</text>
+  <text x="330" y="146" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#71717A">（贴吸音棉挡不住缝）</text>
+
+  <!-- Highlighted 1 cm bottom gap -->
+  <rect x="226" y="172" width="40" height="18" fill="#FEE2E2"/>
+  <!-- Thick red wave shooting straight through 1 cm gap and diffracting into room -->
+  <line x1="120" y1="181" x2="328" y2="181" stroke="#B91C1C" stroke-width="3" marker-end="url(#arr-red)"/>
+  <!-- Diffraction fan inside bedroom -->
+  <path d="M 274 181 Q 312 178 344 162" fill="none" stroke="#B91C1C" stroke-width="1.8" marker-end="url(#arr-red)"/>
+  <g fill="none" stroke="#B91C1C" stroke-width="1.6" stroke-linecap="round" opacity="0.85">
+    <path d="M 354 160 A 15 15 0 0 1 354 186"/>
+    <path d="M 366 152 A 23 23 0 0 1 366 188"/>
+  </g>
+  <text x="246" y="204" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">1 cm 门底空隙（隔声 0 dB）</text>
+  <text x="424" y="177" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#B91C1C">绕射直灌</text>
+
+  <!-- Right summary card top -->
+  <rect x="490" y="88" width="292" height="122" rx="5" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.3"/>
+  <rect x="490" y="88" width="5" height="122" rx="2" fill="#B91C1C"/>
+  <text x="508" y="114" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#B91C1C">91.0% 声能经 1% 门缝直灌室内</text>
+  <text x="508" y="138" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#18181B">综合隔声量暴跌至 19.6 dB</text>
+  <text x="508" y="158" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">相比 30 dB 门板白白损失 10.4 dB</text>
+  <line x1="508" y1="170" x2="768" y2="170" stroke="#FECACA" stroke-width="1"/>
+  <text x="508" y="189" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#71717A">泡沫吸音棉多孔透气，仅消室内回声，无法阻隔</text>
+  <text x="508" y="203" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#71717A">室外声波；不封缝贴十层棉仍卡在 19.6 dB</text>
+
+  <!-- ==================== BOTTOM SECTION: 20 元封缝后 ==================== -->
+  <rect x="24" y="234" width="772" height="164" rx="6" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="38" y="255" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#0F766E">20 元封缝后：D/E 型门框密封条 + 门底硅胶挡条（缝隙压至 ≤ 0.1%，仅 16 cm²）</text>
+
+  <!-- Acoustic viewport bottom -->
+  <rect x="36" y="264" width="440" height="122" rx="5" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1"/>
+  <!-- Zone labels -->
+  <text x="116" y="282" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#52525B">走廊 / 客厅声源</text>
+  <text x="394" y="282" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">安静卧室室内</text>
+
+  <!-- Floor line -->
+  <line x1="46" y1="366" x2="466" y2="366" stroke="#52525B" stroke-width="2"/>
+  <!-- Top lintel / frame -->
+  <rect x="224" y="264" width="44" height="11" fill="#D4D4D8" stroke="#71717A" stroke-width="1"/>
+  <!-- Top EPDM D/E seal compressed -->
+  <rect x="229" y="275" width="34" height="6" rx="2" fill="#0F766E"/>
+
+  <!-- Door panel -->
+  <rect x="229" y="281" width="34" height="68" rx="1" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="246" y="311" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="700" fill="#0F766E">门板</text>
+  <text x="246" y="325" text-anchor="middle" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#0F766E">30dB</text>
+
+  <!-- Bottom silicone door sweep / foam stopper sealing gap completely -->
+  <rect x="227" y="349" width="38" height="17" rx="3" fill="#0F766E"/>
+  <line x1="231" y1="364" x2="261" y2="364" stroke="#99F6E4" stroke-width="2"/>
+
+  <!-- Sound source arcs on left -->
+  <g fill="none" stroke="#52525B" stroke-width="1.8" stroke-linecap="round">
+    <path d="M 74 306 A 14 14 0 0 1 74 334"/>
+    <path d="M 86 298 A 24 24 0 0 1 86 342"/>
+    <path d="M 98 290 A 34 34 0 0 1 98 350"/>
+  </g>
+
+  <!-- Upper wave attenuated by door -->
+  <line x1="126" y1="310" x2="220" y2="310" stroke="#71717A" stroke-width="1.6" marker-end="url(#arr-slate)"/>
+  <line x1="270" y1="310" x2="316" y2="310" stroke="#0F766E" stroke-width="1.3" stroke-dasharray="3 3" marker-end="url(#arr-teal)"/>
+  <text x="324" y="307" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#0F766E">声能大幅衰减</text>
+  <text x="324" y="322" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#52525B">D/E 框边条压缩密闭</text>
+
+  <!-- Lower wave BLOCKED at silicone seal -->
+  <line x1="120" y1="358" x2="206" y2="358" stroke="#52525B" stroke-width="2"/>
+  <g stroke="#0F766E" stroke-width="2.2" stroke-linecap="round">
+    <line x1="211" y1="352" x2="221" y2="364"/>
+    <line x1="221" y1="352" x2="211" y2="364"/>
+  </g>
+  <text x="164" y="350" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="700" fill="#0F766E">直通声道切断</text>
+  <text x="342" y="359" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#0F766E">硅胶贴地挡条 / 套插海绵条</text>
+  <text x="246" y="380" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#0F766E">可撕无痕，不伤门漆</text>
+
+  <!-- Right summary card bottom -->
+  <rect x="490" y="264" width="292" height="122" rx="5" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.3"/>
+  <rect x="490" y="264" width="5" height="122" rx="2" fill="#0F766E"/>
+  <text x="508" y="290" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#0F766E">综合隔声回升至 27.0 dB 以上</text>
+  <text x="508" y="314" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#18181B">净赚 7.4–10.2 dB（主观响度近减半）</text>
+  <text x="508" y="334" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#52525B">缝隙 1%–2% 压至 ≤ 0.1%（16 cm²）</text>
+  <line x1="508" y1="346" x2="768" y2="346" stroke="#99F6E4" stroke-width="1"/>
+  <text x="508" y="365" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B">10 秒自测：夜晚关卧室灯、开客厅灯，</text>
+  <text x="508" y="379" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B">门框与门底所有透光缝隙即主漏声通道</text>
+</svg>

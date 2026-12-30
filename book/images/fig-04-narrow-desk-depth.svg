@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 404" width="820" height="404">
+  <defs>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#52525B"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B45309"/>
+    </marker>
+    <pattern id="wall-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#A1A1AA" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+
+  <!-- Crisp white card background -->
+  <rect x="1" y="1" width="818" height="402" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+
+  <!-- Title -->
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#18181B">60 cm 窄书桌放 27 寸显示器：原装底座 vs C 型悬臂支架视距对比</text>
+  <line x1="28" y1="46" x2="792" y2="46" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Shared Horizontal Ruler (Scale: 1 cm = 8 px; Wall x=80, Desk end x=560 (60cm), Eye x=600 (65cm)) -->
+  <line x1="80" y1="68" x2="560" y2="68" stroke="#52525B" stroke-width="1.2" marker-start="url(#arr-slate)" marker-end="url(#arr-slate)"/>
+  <rect x="260" y="57" width="120" height="20" rx="3" fill="#FFFFFF"/>
+  <text x="320" y="71" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#18181B">60 cm 窄书桌深度</text>
+  <line x1="560" y1="68" x2="600" y2="68" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="580" y="61" text-anchor="middle" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#1D4ED8">+5cm</text>
+  <text x="646" y="71" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B">眼位距后墙 65 cm</text>
+
+  <!-- Vertical dashed guide lines -->
+  <line x1="560" y1="74" x2="560" y2="342" stroke="#D4D4D8" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="600" y1="74" x2="600" y2="342" stroke="#BFDBFE" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- ==================== TOP PROFILE: 原装底座 ==================== -->
+  <rect x="24" y="84" width="772" height="122" rx="6" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.2"/>
+  <text x="38" y="104" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">方案 A｜原装底座：底座与立柱占深 22–25 cm，把屏幕大幅往前推</text>
+
+  <!-- Inner white viewport -->
+  <rect x="64" y="114" width="560" height="82" rx="4" fill="#FFFFFF" stroke="#FECACA" stroke-width="1"/>
+  <!-- Back wall (x=64..80) -->
+  <rect x="64" y="114" width="16" height="82" fill="url(#wall-hatch)" stroke="#A1A1AA" stroke-width="1"/>
+  <text x="50" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B" transform="rotate(-90 50 158)">后墙</text>
+
+  <!-- Desk slab (x=80..560, y=184..192) -->
+  <rect x="80" y="184" width="480" height="8" fill="#D4D4D8" stroke="#71717A" stroke-width="1"/>
+
+  <!-- Original Stand + Screen at x=280 (25 cm from wall: 80 + 200 = 280) -->
+  <rect x="136" y="179" width="144" height="5" rx="1" fill="#71717A"/>
+  <path d="M 192 179 L 218 152 L 270 152" fill="none" stroke="#52525B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="272" y="128" width="8" height="46" rx="2" fill="#18181B"/>
+  <text x="298" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="700" fill="#18181B">屏幕</text>
+
+  <!-- Dimension 25 cm -->
+  <line x1="84" y1="164" x2="268" y2="164" stroke="#B45309" stroke-width="1.4" marker-start="url(#arr-amber)" marker-end="url(#arr-amber)"/>
+  <rect x="116" y="153" width="122" height="18" rx="3" fill="#FFFBEB"/>
+  <text x="177" y="166" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#B45309">底座+走线占 25 cm</text>
+
+  <!-- Dimension 40 cm (x=280..600) -->
+  <line x1="286" y1="148" x2="584" y2="148" stroke="#B91C1C" stroke-width="1.8" marker-start="url(#arr-red)" marker-end="url(#arr-red)"/>
+  <rect x="372" y="136" width="136" height="22" rx="4" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+  <text x="440" y="151" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#B91C1C">眼距仅剩 40 cm</text>
+
+  <!-- Eye icon at x=600 -->
+  <g transform="translate(600, 148)">
+    <path d="M -12 0 Q 0 -9 12 0 Q 0 9 -12 0 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5"/>
+    <circle cx="-3" cy="0" r="3.5" fill="#18181B"/>
+  </g>
+  <text x="600" y="170" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#52525B">眼睛</text>
+
+  <!-- Right verdict box A -->
+  <rect x="634" y="114" width="150" height="82" rx="5" fill="#FFFFFF" stroke="#FECACA" stroke-width="1.2"/>
+  <text x="709" y="136" text-anchor="middle" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#B91C1C">HFOV = 73.5°</text>
+  <text x="709" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600" fill="#B91C1C">过近 · 压迫视野</text>
+  <text x="709" y="178" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B">底座占满桌面黄金区</text>
+
+  <!-- ==================== BOTTOM PROFILE: C 型悬臂支架 ==================== -->
+  <rect x="24" y="218" width="772" height="122" rx="6" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.4"/>
+  <text x="38" y="238" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#0F766E">方案 B｜C 型夹持悬臂支架：面板贴近后墙仅 8 cm（立刻抢回 17 cm 眼距）</text>
+
+  <!-- Inner white viewport -->
+  <rect x="64" y="248" width="560" height="82" rx="4" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1"/>
+  <!-- Back wall -->
+  <rect x="64" y="248" width="16" height="82" fill="url(#wall-hatch)" stroke="#A1A1AA" stroke-width="1"/>
+  <text x="50" y="292" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B" transform="rotate(-90 50 292)">后墙</text>
+
+  <!-- Desk slab -->
+  <rect x="80" y="318" width="480" height="8" fill="#D4D4D8" stroke="#71717A" stroke-width="1"/>
+
+  <!-- C-clamp at rear edge (x=80..112) + reinforcement plate + folded arm + screen at x=144 (8 cm from wall) -->
+  <rect x="82" y="314" width="36" height="4" rx="1" fill="#0F766E"/>
+  <rect x="82" y="326" width="36" height="4" rx="1" fill="#0F766E"/>
+  <path d="M 86 314 L 86 330 M 96 314 L 96 286 L 134 282" fill="none" stroke="#0F766E" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="136" y="256" width="8" height="50" rx="2" fill="#0F766E"/>
+
+  <!-- Dimension 8 cm -->
+  <line x1="83" y1="306" x2="139" y2="306" stroke="#0F766E" stroke-width="1.2"/>
+  <rect x="103" y="294" width="28" height="14" rx="2" fill="#FFFFFF"/>
+  <text x="117" y="304" text-anchor="middle" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0F766E">8cm</text>
+
+  <!-- Dimension 57 cm (x=144..600) -->
+  <line x1="150" y1="282" x2="584" y2="282" stroke="#0F766E" stroke-width="2" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+  <rect x="278" y="270" width="186" height="22" rx="4" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+  <text x="371" y="285" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#0F766E">眼距抢回至 57 cm（+17 cm）</text>
+
+  <!-- Reinforcement note -->
+  <text x="320" y="311" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#52525B">桌面完全腾空 · 蜂窝板/薄刨花板务必上下垫加固钢板防压裂</text>
+
+  <!-- Eye icon at x=600 -->
+  <g transform="translate(600, 282)">
+    <path d="M -12 0 Q 0 -9 12 0 Q 0 9 -12 0 Z" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+    <circle cx="-3" cy="0" r="3.5" fill="#0F766E"/>
+  </g>
+  <text x="600" y="304" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#52525B">眼睛</text>
+
+  <!-- Right verdict box B -->
+  <rect x="634" y="248" width="150" height="82" rx="5" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.2"/>
+  <text x="709" y="270" text-anchor="middle" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#0F766E">HFOV = 55.3°</text>
+  <text x="709" y="292" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">达标 · 视野舒适</text>
+  <text x="709" y="312" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#52525B">悬臂百元，搬家拆走</text>
+
+  <!-- ==================== BOTTOM TIP STRIP ==================== -->
+  <rect x="24" y="352" width="772" height="36" rx="5" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.1"/>
+  <text x="410" y="375" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#1D4ED8">进阶拉满：C 型支架 + 书桌离墙 5 cm → 眼距达 62 cm（HFOV = 51.5°，落入 27 寸 57.4–82.1 cm 舒适中段）</text>
+</svg>
