@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>程序员的租房、合租与居家环境指南 · 工具台</title>
+  <link rel="stylesheet" href="./app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand-title">程序员的租房、合租与居家环境指南 · 工具台</span>
+    <div class="top-actions">
+      <a class="top-notes-link" href="./notes/">公开笔记（12 章） →</a>
+      <div class="theme-switch" role="group" aria-label="配色切换">
+        <button type="button" data-theme-set="light" class="active">浅色</button>
+        <button type="button" data-theme-set="dark">深色</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <nav class="sidebar" aria-label="交互工具模块">
+      <div class="tabs" id="tabBar">
+        <button type="button" class="tab-btn active" data-tab="ergo">
+          <span class="tab-num">01</span>
+          <span>窄桌工位人体工学图解器</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="power">
+          <span class="tab-num">02</span>
+          <span>合租电费分摊与跳闸功率器</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="safety">
+          <span class="tab-num">03</span>
+          <span>污渍化学与安全 30 秒速查</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="checklist">
+          <span class="tab-num">04</span>
+          <span>看房 / 签约 / 退租核对清单</span>
+        </button>
+      </div>
+    </nav>
+
+    <main class="workspace">
+      <!-- 01: Narrow-Desk Ergonomics Visualizer -->
+      <section class="panel active" id="panel-ergo">
+        <div class="lab-header">
+          <div>
+            <h1 class="lab-title">01 · 窄桌工位人体工学图解器</h1>
+            <p class="lab-subtitle">出租屋常见的 75 cm 固定书桌和 60 cm 窄桌面往往偏高且偏浅。输入身高与桌面尺寸，直接算清脚踏高度、实得眼距与低成本不破墙补救项。</p>
+          </div>
+        </div>
+
+        <div class="grid-aside">
+          <div>
+            <div class="config-group">
+              <h4>人体与桌面参数</h4>
+
+              <div class="field">
+                <label for="ergoHeight">
+                  <span>本人身高 H</span>
+                  <span class="val" id="ergoHeightVal">172 cm</span>
+                </label>
+                <input type="range" id="ergoHeight" min="150" max="195" step="1" value="172" />
+              </div>
+
+              <div class="field">
+                <label for="ergoDeskH">
+                  <span>出租屋固定书桌高度</span>
+                  <span class="val" id="ergoDeskHVal">75 cm</span>
+                </label>
+                <input type="range" id="ergoDeskH" min="68" max="80" step="1" value="75" />
+              </div>
+
+              <div class="field" style="margin-bottom: 0;">
+                <label for="ergoDeskD">
+                  <span>书桌深度（前后宽）</span>
+                  <span class="val" id="ergoDeskDVal">60 cm</span>
+                </label>
+                <input type="range" id="ergoDeskD" min="45" max="80" step="1" value="60" />
+              </div>
+            </div>
+
+            <div class="config-group">
+              <h4>显示方案</h4>
+              <div class="btn-group" id="ergoDisplayBtns" style="margin-bottom: 0;">
+                <button type="button" class="btn active" data-display="27">27 寸显示器</button>
+                <button type="button" class="btn" data-display="24">24 寸显示器</button>
+                <button type="button" class="btn" data-display="32">32 寸显示器</button>
+                <button type="button" class="btn" data-display="laptop">笔记本独用</button>
+              </div>
+            </div>
+
+            <div class="config-group" style="margin-bottom: 0;">
+              <h4 id="ergoMountTitle">显示器支撑方式</h4>
+              <div class="btn-group" id="ergoMountBtns" style="margin-bottom: 6px;">
+                <button type="button" class="btn active" data-mount="stand">原装底座（占 22 cm）</button>
+                <button type="button" class="btn" data-mount="arm">C 型夹持悬臂支架（占 5 cm）</button>
+              </div>
+              <div class="section-note" id="ergoMountHint">原装底座通常将屏幕推离墙面 20–25 cm，挤压窄桌可用纵深。</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="metrics" id="ergoMetrics" style="margin-top: 0;"></div>
+
+            <div class="svg-frame" style="margin-bottom: 16px;">
+              <svg id="ergoSvg" viewBox="0 0 680 340" role="img" aria-label="窄桌工位侧视人体工学示意图"></svg>
+            </div>
+
+            <h2 class="section-title">
+              <span>针对当前参数的不破墙低成本补救清单</span>
+              <span class="section-note" id="ergoStatusTag"></span>
+            </h2>
+            <ul class="audit-list" id="ergoRemediation"></ul>
+          </div>
+        </div>
+
+        <div class="note-link-bar">
+          <span>对应公开笔记：LIVE-04 窄桌工位的人体工学与可带走调校</span>
+          <div class="note-links">
+            <a href="./notes/04-narrow-desk-ergonomics-and-posture/">阅读第 04 章笔记 →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02: Shared Utilities Split & Circuit Breaker Calculator -->
+      <section class="panel" id="panel-power">
+        <div class="lab-header">
+          <div>
+            <h1 class="lab-title">02 · 合租电费分摊与跳闸功率器</h1>
+            <p class="lab-subtitle">把合租分表、公区差额与阶梯加价算清楚，并在插上大功率取暖器或吹风机之前核对排插与空开红线。</p>
+          </div>
+        </div>
+
+        <!-- Section A -->
+        <div class="section-block">
+          <h2 class="section-title">
+            <span>A. 合租分表 + 公区 + 阶梯电价公平分摊器</span>
+            <span class="section-note">总表扣减卧室分表即为公区与线损差额，三种算法严格守恒</span>
+          </h2>
+
+          <div class="grid-split">
+            <div>
+              <div class="config-group">
+                <h4>1. 电价模式与单价（元 / kWh）</h4>
+                <div class="btn-group" id="tariffModeBtns" style="margin-bottom: 10px;">
+                  <button type="button" class="btn active" data-tariff="tiered">民电三档阶梯</button>
+                  <button type="button" class="btn" data-tariff="flat">固定 / 商电单价</button>
+                </div>
+
+                <div id="tierRatesBox" class="tier-inputs">
+                  <div class="tier-cell">
+                    <label for="rateTier1">一档 0–240</label>
+                    <input type="number" id="rateTier1" min="0" step="0.01" value="0.50" />
+                  </div>
+                  <div class="tier-cell">
+                    <label for="rateTier2">二档 241–400</label>
+                    <input type="number" id="rateTier2" min="0" step="0.01" value="0.55" />
+                  </div>
+                  <div class="tier-cell">
+                    <label for="rateTier3">三档 400+</label>
+                    <input type="number" id="rateTier3" min="0" step="0.01" value="0.80" />
+                  </div>
+                </div>
+
+                <div id="flatRateBox" class="field" style="display: none; margin-bottom: 0;">
+                  <label for="rateFlat"><span>固定 / 商电单价（元 / kWh）</span></label>
+                  <input type="number" id="rateFlat" min="0" step="0.01" value="1.20" />
+                </div>
+              </div>
+
+              <div class="config-group" style="margin-bottom: 0;">
+                <h4>2. 总表与室友卧室分表（kWh）</h4>
+                <div class="field">
+                  <label for="totalMeterInput">
+                    <span>当月总表用电量</span>
+                    <span class="val" id="publicDiffHint"></span>
+                  </label>
+                  <input type="number" id="totalMeterInput" min="0" step="1" value="520" />
+                </div>
+
+                <div class="roommate-head">
+                  <span></span>
+                  <span>室友姓名（勾选即参与分摊）</span>
+                  <span>分表 kWh</span>
+                </div>
+                <div id="roommateList"></div>
+                <div class="section-note" style="margin-top: 6px;">默认 3 人合租（A 260、B 90、C 50）；勾选或填入第 4 行即可切换为 4 人合租。</div>
+              </div>
+            </div>
+
+            <div>
+              <div id="splitErrorBox" style="display: none;"></div>
+              <div class="metrics" id="splitMetrics" style="margin-top: 0;"></div>
+              <div class="tier-breakdown-bar" id="splitTierBar"></div>
+
+              <div class="table-scroll" style="margin-bottom: 14px;">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>室友</th>
+                      <th class="num">分表</th>
+                      <th class="num">含公区总度</th>
+                      <th class="num">粗暴人均</th>
+                      <th class="num">综合均价法</th>
+                      <th class="num">阶梯配额注水法</th>
+                      <th class="num">等效单价</th>
+                    </tr>
+                  </thead>
+                  <tbody id="splitTableBody"></tbody>
+                </table>
+              </div>
+
+              <div class="section-title" style="margin-bottom: 8px;">
+                <span>阶梯配额注水法分档明细（每人各档占用 kWh）</span>
+                <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
+                  <select id="billExportMethod" aria-label="对账单采用算法" style="width: auto; padding: 4px 8px; font-size: 12px;">
+                    <option value="marginal" selected>按阶梯配额注水法导出</option>
+                    <option value="blended">按综合均价法导出</option>
+                    <option value="equal">按粗暴人均导出</option>
+                  </select>
+                  <button type="button" class="btn primary" id="copyBillBtn">一键复制微信室友群对账单</button>
+                </div>
+              </div>
+
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>室友</th>
+                      <th class="num">一档占用</th>
+                      <th class="num">二档占用</th>
+                      <th class="num">三档占用</th>
+                      <th class="num">合计电量</th>
+                      <th class="num">应付金额</th>
+                    </tr>
+                  </thead>
+                  <tbody id="splitAllocBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section B -->
+        <div class="section-block">
+          <h2 class="section-title">
+            <span>B. 出租屋并发功率与断路器跳闸红线核算器</span>
+            <span class="section-note">按 220V 单相交流与 GB/T 10963.1（IEC 60898-1）C 型热脱扣阈值核算</span>
+          </h2>
+
+          <div class="btn-group" id="breakerBtns" role="group" aria-label="保护设备规格">
+            <button type="button" class="btn" data-breaker="strip10">10A 普通排插（2200W）</button>
+            <button type="button" class="btn active" data-breaker="c16">C16 插座分路空开（3520W）</button>
+            <button type="button" class="btn" data-breaker="c20">C20 空调专线（4400W）</button>
+            <button type="button" class="btn" data-breaker="c32">C32 入户总开（7040W）</button>
+          </div>
+
+          <div class="grid-split">
+            <div>
+              <div class="section-title" style="margin-bottom: 8px;">
+                <span>勾选同时开启的电器</span>
+                <div style="display: flex; gap: 6px;">
+                  <button type="button" class="btn" id="appResetDefaultBtn">演示超载组合</button>
+                  <button type="button" class="btn" id="appClearBtn">清空</button>
+                </div>
+              </div>
+              <div class="appliance-grid" id="applianceGrid"></div>
+            </div>
+
+            <div>
+              <div class="metrics" id="breakerMetrics" style="margin-top: 0;"></div>
+
+              <div class="svg-frame" style="margin-bottom: 12px;">
+                <svg id="breakerSvg" viewBox="0 0 680 128" role="img" aria-label="并发电流与断路器跳闸红线水平电流表"></svg>
+              </div>
+
+              <div id="breakerAlertBox"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="note-link-bar">
+          <span>对应公开笔记：LIVE-03 合租账本与隐私边界 · LIVE-08 电价、电表校核与断路器</span>
+          <div class="note-links">
+            <a href="./notes/03-roommate-utilities-split-and-privacy/">阅读第 03 章笔记 →</a>
+            <a href="./notes/08-electricity-tariffs-meter-check-and-breakers/">阅读第 08 章笔记 →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03: Cleaning Chemistry & 30s Emergency Reference -->
+      <section class="panel" id="panel-safety">
+        <div class="lab-header">
+          <div>
+            <h1 class="lab-title">03 · 污渍化学与出租屋安全 30 秒速查台</h1>
+            <p class="lab-subtitle">清洁按污渍酸碱方向对症下药，严守含氯漂白剂不碰酸红线；突发险情按物理机理先断源再处置。</p>
+          </div>
+        </div>
+
+        <!-- Section A: Stain Chemistry -->
+        <div class="section-block">
+          <h2 class="section-title">
+            <span>A. 常见污渍化学对症速查</span>
+            <span class="section-note">点选污渍类型，立即查看 pH 方向、药剂水温步骤与禁区</span>
+          </h2>
+
+          <div class="btn-group" id="stainBtns" role="group" aria-label="污渍类型"></div>
+          <div id="stainDetail"></div>
+        </div>
+
+        <!-- Section B: 30s Emergency Cards -->
+        <div class="section-block">
+          <h2 class="section-title">
+            <span>B. 出租屋高发突发险情 30 秒处置卡</span>
+            <span class="section-note">先看绿框正确顺序，避开红框致命误操作</span>
+          </h2>
+
+          <div class="btn-group" id="emergencyBtns" role="group" aria-label="突发险情"></div>
+          <div class="grid-2" id="emergencyDetail"></div>
+        </div>
+
+        <div class="note-link-bar">
+          <span>对应公开笔记：LIVE-10 清洁化学与退租还原 · LIVE-11 出租屋用电、燃气与消防底线</span>
+          <div class="note-links">
+            <a href="./notes/10-cleaning-chemistry-stains-and-moveout/">阅读第 10 章笔记 →</a>
+            <a href="./notes/11-electrical-gas-and-fire-safety-basics/">阅读第 11 章笔记 →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04: Field Inspection / Signing / Move-out Checklists -->
+      <section class="panel" id="panel-checklist">
+        <div class="lab-header">
+          <div>
+            <h1 class="lab-title">04 · 看房 / 合租签约 / 退租现场核对清单</h1>
+            <p class="lab-subtitle">带到现场逐项打勾，勾选状态自动保存在本机浏览器中；支持一键复制文本发给室友或打印成纸质单。</p>
+          </div>
+        </div>
+
+        <div class="btn-group no-print" id="checkSceneBtns" role="group" aria-label="核对场景">
+          <button type="button" class="btn active" data-scene="viewing">1. 看房物理排查（12 项）</button>
+          <button type="button" class="btn" data-scene="signing">2. 合租签约与账本（10 项）</button>
+          <button type="button" class="btn" data-scene="handover">3. 入住与退租交接（10 项）</button>
+        </div>
+
+        <div class="progress-bar-box">
+          <div class="progress-head">
+            <span id="checkSceneTitle" style="font-weight: 600;">1. 看房物理排查</span>
+            <span class="progress-count" id="checkProgressText">已完成 0 / 12 项（0%）</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="checkProgressFill" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <div class="btn-group no-print" style="justify-content: space-between; align-items: center;">
+          <div class="btn-group" style="margin-bottom: 0;">
+            <button type="button" class="btn primary" id="copyCheckBtn">复制当前场景清单（含勾选状态）</button>
+            <button type="button" class="btn" id="printCheckBtn">打印当前清单</button>
+          </div>
+          <button type="button" class="btn" id="clearCheckBtn">清空本场景勾选</button>
+        </div>
+
+        <ul class="checklist-list" id="checklistContainer"></ul>
+
+        <div class="note-link-bar">
+          <span>对应公开笔记：LIVE-01 看房物理排查 · LIVE-02 租约押金与留证 · LIVE-12 搬家、反臭与维护</span>
+          <div class="note-links">
+            <a href="./notes/01-apartment-hunting-physical-checks/">第 01 章 →</a>
+            <a href="./notes/02-lease-contracts-deposit-and-handover/">第 02 章 →</a>
+            <a href="./notes/12-moving-packing-drain-odor-and-maintenance/">第 12 章 →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <span>本地纯静态工具台：所有参数、电费账本与勾选进度均只在当前浏览器本地计算和保存，不上传任何数据。</span>
+    <span><a href="./notes/">进入公开笔记（12 章）</a></span>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
