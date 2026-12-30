@@ -91,6 +91,21 @@ def main() -> int:
             f"{c_imp:>6d} imp/kWh     | {exp:13.1f} imp | {low:6.1f} - {high:6.1f} imp | {t_10:13.2f} s | {fast_15:12.1f} imp"
         )
 
+    print("\n== 4. Winter Heating COP Cost Comparison (2.0 kW Heat Output, 8 h/day x 60 days = 960 kWh_th) ==")
+    heat_kwh = 2.0 * 8.0 * 60.0
+    print(f"{'Heating Setup':<44} | {'COP':>5} | {'Elec kWh':>9} | {'@0.55 RMB':>10} | {'@1.50 RMB':>10}")
+    print("-" * 90)
+    setups = [
+        ("Resistive heater (baseboard / oil / fan)", 1.0),
+        ("Old AC + electric aux heat ON (~eff COP)", 1.7),
+        ("Inverter heat-pump AC (5 C outdoor, no aux)", 3.0),
+    ]
+    for label, cop in setups:
+        elec = heat_kwh / cop
+        print(
+            f"{label:<44} | {cop:5.1f} | {elec:9.1f} | {elec * 0.55:9.0f}Y | {elec * 1.50:9.0f}Y"
+        )
+
     return 0
 
 
