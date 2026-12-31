@@ -47,6 +47,35 @@ def _write_redirects(site_dir: Path) -> int:
     return count
 
 
+def _verify_built_site(site_dir: Path) -> None:
+    """Fail build if key workbench/notes links or PWA assets are broken."""
+    required = [
+        site_dir / "index.html",
+        site_dir / "calc_core.js",
+        site_dir / "app.js",
+        site_dir / "app.css",
+        site_dir / "manifest.json",
+        site_dir / "sw.js",
+        site_dir / "notes" / "index.html",
+    ]
+    missing = [str(p.relative_to(site_dir)) for p in required if not p.exists()]
+    if missing:
+        raise RuntimeError(f"built site missing required files: {missing}")
+
+    notes_index = (site_dir / "notes" / "index.html").read_text(encoding="utf-8")
+    broken_root = (
+        'href="https://github.com/zyaochen/programmer-living-guide/tree/main/."'
+    )
+    if broken_root in notes_index:
+        raise RuntimeError(
+            "notes/index.html workbench link was rewritten to GitHub repo root"
+        )
+    if 'href="../"' not in notes_index:
+        raise RuntimeError(
+            "notes/index.html missing relative link back to workbench ../"
+        )
+
+
 def build_site(site_dir: Path = SITE_DIR) -> None:
     if site_dir.exists():
         shutil.rmtree(site_dir)
@@ -63,12 +92,15 @@ def build_site(site_dir: Path = SITE_DIR) -> None:
     )
 
     for item in sorted(WORKBENCH_DIR.iterdir()):
+        if item.name.startswith("test_"):
+            continue
         if item.is_file():
             shutil.copy2(item, site_dir / item.name)
         elif item.is_dir():
             shutil.copytree(item, site_dir / item.name)
 
     n_redir = _write_redirects(site_dir)
+    _verify_built_site(site_dir)
     print(f"BUILT {site_dir} (workbench at /, notes at /notes/, {n_redir} redirects)")
 
 

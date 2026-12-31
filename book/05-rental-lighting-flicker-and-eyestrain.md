@@ -87,7 +87,7 @@ $$
 
 ## 四、数据验算（`calc/05.py`）
 
-运行 `python3 calc/05.py`，核对平方反比定律下的桌面照度分布、不同补光方式下的屏幕—墙面亮度比，以及 IEEE Std 1789-2015 频闪风险分级：
+运行 [`calc/05.py`](../calc/05.py)（`python3 calc/05.py`，工位桌面几何调校见[在线工具台 · 窄桌工位图解器](../#ergo)），核对平方反比定律下的桌面照度分布、不同补光方式下的屏幕—墙面亮度比，以及 IEEE Std 1789-2015 频闪风险分级：
 
 ```text
 == 1. Desk Illuminance via Inverse-Square Cosine Law (GB 50034 target: 300-500 lx) ==

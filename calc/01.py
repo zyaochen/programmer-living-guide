@@ -86,5 +86,24 @@ def main() -> None:
             print(f"{name:<10} {shadow_top:>9.1f}m {f'F{min_floor}':>10}  {state_str}")
 
 
-if __name__ == "__main__":
+
+def _cli(argv: list[str] | None = None) -> int:
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--list-params",
+        action="store_true",
+        help="print tweakable constants then exit",
+    )
+    args = parser.parse_args(argv)
+    if args.list_params:
+        print("CITIES=", CITIES)
+        print("FLOOR_HEIGHT_M=", FLOOR_HEIGHT_M)
+        print("SILL_OFFSET_M=", SILL_OFFSET_M)
+        return 0
     main()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(_cli())

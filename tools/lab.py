@@ -32,11 +32,17 @@ def run_script(path: Path, quiet: bool = False) -> tuple[int, str]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--all",
+        dest="run_all",
+        action="store_true",
+        help="run all chapter verification scripts",
+    )
     parser.add_argument("targets", nargs="*", help="'list', 'all', or chapter numbers")
     args = parser.parse_args(argv)
 
     scripts = available_scripts()
-    if not args.targets or args.targets == ["list"]:
+    if not args.run_all and (not args.targets or args.targets == ["list"]):
         for p in scripts:
             first_doc = ""
             for line in p.read_text(encoding="utf-8").splitlines()[:5]:
@@ -49,7 +55,7 @@ def main(argv: list[str] | None = None) -> int:
 
     selected = (
         scripts
-        if args.targets == ["all"]
+        if args.run_all or args.targets == ["all"]
         else [CALC_DIR / f"{int(t):02d}.py" for t in args.targets]
     )
     rc_all = 0

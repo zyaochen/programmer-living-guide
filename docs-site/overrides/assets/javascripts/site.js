@@ -41,4 +41,32 @@
   });
 
   if (typeof document$ !== "undefined") document$.subscribe(close);
+
+  // Inject a persistent "返回工具台" link in the MkDocs Material top header.
+  function workbenchRootUrl() {
+    var p = window.location.pathname || "/";
+    var idx = p.indexOf("/notes/");
+    if (idx >= 0) return p.slice(0, idx + 1);
+    if (p.endsWith("/notes")) return p.slice(0, -5) || "/";
+    return "../";
+  }
+
+  function injectWorkbenchLink() {
+    var inner = document.querySelector(".md-header__inner");
+    if (!inner || inner.querySelector(".site-workbench-link")) return;
+    var link = document.createElement("a");
+    link.className = "site-workbench-link";
+    link.href = workbenchRootUrl();
+    link.textContent = "← 工具台";
+    link.title = "返回本地交互工具台";
+    var source = inner.querySelector(".md-header__source");
+    if (source) {
+      inner.insertBefore(link, source);
+    } else {
+      inner.appendChild(link);
+    }
+  }
+
+  injectWorkbenchLink();
+  if (typeof document$ !== "undefined") document$.subscribe(injectWorkbenchLink);
 })();

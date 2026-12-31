@@ -118,7 +118,7 @@ $$
 
 ## 五、数据验算（`calc/10.py`）
 
-运行 `python3 calc/10.py`，按化学计量验算 5% 次氯酸钠与过量盐酸在密闭卫生间中产生的氯气浓度（对照 OSHA PEL Ceiling 与 NIOSH IDLH）、柠檬酸除垢溶解上限，以及常见污渍酸碱匹配查询矩阵：
+运行 [`calc/10.py`](../calc/10.py)（`python3 calc/10.py`，日常去渍与清洁剂混用自查可直接打开[在线工具台 · 污渍化学与混用排查台](../#safety)），按化学计量验算 5% 次氯酸钠与过量盐酸在密闭卫生间中产生的氯气浓度（对照 OSHA PEL Ceiling 与 NIOSH IDLH）、柠檬酸除垢溶解上限，以及常见污渍酸碱匹配查询矩阵：
 
 ```text
 == 1. NaClO (5% Bleach) + Excess HCl -> Cl2 Gas in Enclosed Bathroom (20 C, 1 atm) ==

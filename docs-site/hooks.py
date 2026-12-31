@@ -113,6 +113,13 @@ def _outbound(target, page, config, files):
     repo_path = os.path.normpath(
         os.path.join(config["extra"].get("repo_prefix", ""), rel)
     )
+    if repo_path == ".":
+        # Links pointing to the parent site root (the workbench mounted at /).
+        # README.md renders at /notes/index.html (../ -> /), while chapters render at
+        # /notes/<slug>/index.html (../../ -> /).
+        if os.path.basename(page.file.src_uri) in ("README.md", "index.md"):
+            return None
+        return "../../" + (f"#{anchor}" if anchor else "")
     if repo_path.startswith("..") or not (root / repo_path).exists():
         return None
     kind = "tree" if (root / repo_path).is_dir() else "blob"

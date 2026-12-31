@@ -195,7 +195,31 @@
   border: 1px solid var(--site-border);
   cursor: zoom-in;
 }
-[data-md-color-scheme="slate"] .md-content .md-typeset p > img:only-child { filter: brightness(0.92); }
+[data-md-color-scheme="slate"] .md-content .md-typeset p > img:only-child {
+  filter: brightness(0.88) contrast(0.96);
+  background: #f1f5f9;
+}
+
+.site-workbench-link {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 0.4rem;
+  padding: 0.22rem 0.6rem;
+  border: 1px solid var(--site-border);
+  border-radius: 6px;
+  background: var(--site-surface);
+  color: var(--site-accent) !important;
+  font-size: 0.66rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.site-workbench-link:hover {
+  background: var(--site-accent-soft);
+  border-color: var(--site-accent);
+}
 
 .site-zoom {
   position: fixed;

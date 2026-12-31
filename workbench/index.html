@@ -4,6 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>程序员的租房、合租与居家环境指南 · 工具台</title>
+  <meta name="description" content="给漂泊在外的程序员：不破墙、低成本、可搬走的租房合租与居家环境纯本地工具台——窄桌工位、合租电费与快表秒表、污渍混用速查、看房比价采光与多房源离线清单。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="程序员的租房、合租与居家环境指南 · 工具台" />
+  <meta property="og:description" content="窄桌工位人体工学、合租阶梯电费与 10 脉冲测快表、污渍化学混用红绿灯、看房比价采光及多房源离线核对清单。" />
+  <meta property="og:url" content="https://zyaochen.github.io/programmer-living-guide/" />
+  <meta name="theme-color" content="#1D4ED8" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="manifest" href="./manifest.json" />
   <link rel="stylesheet" href="./app.css" />
 </head>
 <body>
@@ -27,15 +35,19 @@
         </button>
         <button type="button" class="tab-btn" data-tab="power">
           <span class="tab-num">02</span>
-          <span>合租电费分摊与跳闸功率器</span>
+          <span>合租电费、跳闸与快表秒表</span>
         </button>
         <button type="button" class="tab-btn" data-tab="safety">
           <span class="tab-num">03</span>
-          <span>污渍化学与安全 30 秒速查</span>
+          <span>污渍混用与安全 30 秒速查</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="compare">
+          <span class="tab-num">04</span>
+          <span>看房比价、采光与室内空气</span>
         </button>
         <button type="button" class="tab-btn" data-tab="checklist">
-          <span class="tab-num">04</span>
-          <span>看房 / 签约 / 退租核对清单</span>
+          <span class="tab-num">05</span>
+          <span>多房源看房 / 签约 / 退租清单</span>
         </button>
       </div>
     </nav>
@@ -46,7 +58,7 @@
         <div class="lab-header">
           <div>
             <h1 class="lab-title">01 · 窄桌工位人体工学图解器</h1>
-            <p class="lab-subtitle">出租屋常见的 75 cm 固定书桌和 60 cm 窄桌面往往偏高且偏浅。输入身高与桌面尺寸，直接算清脚踏高度、实得眼距与低成本不破墙补救项。</p>
+            <p class="lab-subtitle">出租屋常见的 75 cm 固定书桌和 60 cm 窄桌面往往偏高且偏浅。输入身高、桌深与离墙间隙，对齐 LIVE-04 / calc/04.py 口径算清脚踏高度、实得眼距与不破墙补救项。</p>
           </div>
         </div>
 
@@ -71,13 +83,26 @@
                 <input type="range" id="ergoDeskH" min="68" max="80" step="1" value="75" />
               </div>
 
-              <div class="field" style="margin-bottom: 0;">
+              <div class="field">
                 <label for="ergoDeskD">
                   <span>书桌深度（前后宽）</span>
                   <span class="val" id="ergoDeskDVal">60 cm</span>
                 </label>
                 <input type="range" id="ergoDeskD" min="45" max="80" step="1" value="60" />
               </div>
+
+              <div class="field">
+                <label for="ergoWallGap">
+                  <span>书桌拉离墙面距离（零成本抢视距）</span>
+                  <span class="val" id="ergoWallGapVal">0 cm</span>
+                </label>
+                <input type="range" id="ergoWallGap" min="0" max="12" step="1" value="0" />
+              </div>
+
+              <label class="check-row" style="margin-bottom: 0;">
+                <input type="checkbox" id="ergoIncludeKb" />
+                <span>计入机械键盘键帽高度（+2 cm 抬升打字面）</span>
+              </label>
             </div>
 
             <div class="config-group">
@@ -93,10 +118,10 @@
             <div class="config-group" style="margin-bottom: 0;">
               <h4 id="ergoMountTitle">显示器支撑方式</h4>
               <div class="btn-group" id="ergoMountBtns" style="margin-bottom: 6px;">
-                <button type="button" class="btn active" data-mount="stand">原装底座（占 22 cm）</button>
-                <button type="button" class="btn" data-mount="arm">C 型夹持悬臂支架（占 5 cm）</button>
+                <button type="button" class="btn active" data-mount="stand">原装底座（离桌背 25 cm）</button>
+                <button type="button" class="btn" data-mount="arm">C 型夹持悬臂（离桌背 8 cm）</button>
               </div>
-              <div class="section-note" id="ergoMountHint">原装底座通常将屏幕推离墙面 20–25 cm，挤压窄桌可用纵深。</div>
+              <div class="section-note" id="ergoMountHint">原装底座加线材弯折通常将屏幕推离后沿约 25 cm；换 C 型悬臂可贴近后沿至 8 cm，且拉离墙面 5 cm 可进一步释放视距。</div>
             </div>
           </div>
 
@@ -116,51 +141,69 @@
         </div>
 
         <div class="note-link-bar">
-          <span>对应公开笔记：LIVE-04 窄桌工位调校</span>
+          <span>对应公开笔记：LIVE-04 窄桌工位调校 · LIVE-05 灯光护眼</span>
           <div class="note-links">
             <a href="./notes/04-narrow-desk-ergonomics-and-posture/">阅读第 04 章笔记 →</a>
+            <a href="./notes/05-rental-lighting-flicker-and-eyestrain/">阅读第 05 章笔记 →</a>
           </div>
         </div>
       </section>
 
-      <!-- 02: Shared Utilities Split & Circuit Breaker Calculator -->
+      <!-- 02: Shared Utilities Split, Circuit Breaker & 10-Pulse Meter Stopwatch -->
       <section class="panel" id="panel-power">
         <div class="lab-header">
           <div>
-            <h1 class="lab-title">02 · 合租电费分摊与跳闸功率器</h1>
-            <p class="lab-subtitle">把合租分表、公区差额与阶梯加价算清楚，并在插上大功率取暖器或吹风机之前核对排插与空开安全上限。</p>
+            <h1 class="lab-title">02 · 合租电费分摊、跳闸功率与快表秒表</h1>
+            <p class="lab-subtitle">支持城市阶梯预设、上月/本月表底自动算差、分钱守恒微信账单，以及并发功率排查与 10 脉冲现场测快表秒表。</p>
           </div>
         </div>
 
         <!-- Section A -->
         <div class="section-block">
           <h2 class="section-title">
-            <span>A. 合租分表 + 公区 + 阶梯电价公平分摊器</span>
-            <span class="section-note">总表扣减卧室分表即为公区与线损差额，三种算法严格守恒</span>
+            <span>A. 合租月度电费 + 公区 + 水网分摊器</span>
+            <span class="section-note">参数与室友姓名自动保存在本地，导出金额按最大余数法精确到分、总账严丝合缝</span>
           </h2>
 
           <div class="grid-split">
             <div>
               <div class="config-group">
-                <h4>1. 电价模式与单价（元 / kWh）</h4>
-                <div class="btn-group" id="tariffModeBtns" style="margin-bottom: 10px;">
+                <h4>1. 城市阶梯预设与电价（元 / kWh）</h4>
+                <div class="btn-group" id="tariffModeBtns" style="margin-bottom: 8px;">
                   <button type="button" class="btn active" data-tariff="tiered">民电三档阶梯</button>
                   <button type="button" class="btn" data-tariff="flat">固定 / 商电单价</button>
                 </div>
 
-                <div id="tierRatesBox" class="tier-inputs">
-                  <div class="tier-cell">
-                    <label for="rateTier1">一档 0–240</label>
-                    <input type="number" id="rateTier1" min="0" step="0.01" value="0.50" />
+                <div id="tierConfigWrap">
+                  <div class="field" style="margin-bottom: 8px;">
+                    <label for="cityPresetSelect"><span>城市档位参考预设</span></label>
+                    <select id="cityPresetSelect"></select>
                   </div>
-                  <div class="tier-cell">
-                    <label for="rateTier2">二档 241–400</label>
-                    <input type="number" id="rateTier2" min="0" step="0.01" value="0.55" />
+                  <div class="tier-limits">
+                    <div class="tier-cell">
+                      <label for="limitTier1">一档上限（度）</label>
+                      <input type="number" id="limitTier1" min="1" step="10" value="240" />
+                    </div>
+                    <div class="tier-cell">
+                      <label for="limitTier2">二档上限（度）</label>
+                      <input type="number" id="limitTier2" min="2" step="10" value="400" />
+                    </div>
                   </div>
-                  <div class="tier-cell">
-                    <label for="rateTier3">三档 400+</label>
-                    <input type="number" id="rateTier3" min="0" step="0.01" value="0.80" />
+                  <div class="tier-inputs">
+                    <div class="tier-cell">
+                      <label for="rateTier1" id="labelTier1">一档 0–240</label>
+                      <input type="number" id="rateTier1" min="0" step="0.01" value="0.50" />
+                    </div>
+                    <div class="tier-cell">
+                      <label for="rateTier2" id="labelTier2">二档 241–400</label>
+                      <input type="number" id="rateTier2" min="0" step="0.01" value="0.55" />
+                    </div>
+                    <div class="tier-cell">
+                      <label for="rateTier3" id="labelTier3">三档 400+</label>
+                      <input type="number" id="rateTier3" min="0" step="0.01" value="0.80" />
+                    </div>
                   </div>
+                  <div class="section-note" id="cityPresetNote" style="margin-top: 2px;"></div>
                 </div>
 
                 <div id="flatRateBox" class="field" style="display: none; margin-bottom: 0;">
@@ -169,23 +212,62 @@
                 </div>
               </div>
 
-              <div class="config-group" style="margin-bottom: 0;">
+              <div class="config-group">
                 <h4>2. 总表与室友卧室分表（kWh）</h4>
-                <div class="field">
-                  <label for="totalMeterInput">
-                    <span>当月总表用电量</span>
-                    <span class="val" id="publicDiffHint"></span>
-                  </label>
-                  <input type="number" id="totalMeterInput" min="0" step="1" value="520" />
+                <div class="btn-group" id="meterInputModeBtns" style="margin-bottom: 8px;">
+                  <button type="button" class="btn active" data-meter-mode="usage">直接填本月用电</button>
+                  <button type="button" class="btn" data-meter-mode="readings">上月 → 本月表底算差</button>
                 </div>
 
-                <div class="roommate-head">
+                <div id="totalUsageField" class="field">
+                  <label for="totalMeterInput">
+                    <span>当月总表用电量（kWh）</span>
+                    <span class="val" id="publicDiffHint"></span>
+                  </label>
+                  <input type="number" id="totalMeterInput" min="0" step="0.1" value="520" />
+                </div>
+
+                <div id="totalReadingField" class="tier-limits" style="display: none;">
+                  <div class="tier-cell">
+                    <label for="totalPrevInput">总表上月表底</label>
+                    <input type="number" id="totalPrevInput" min="0" step="0.1" value="1000" />
+                  </div>
+                  <div class="tier-cell">
+                    <label for="totalCurrInput">总表本月表底</label>
+                    <input type="number" id="totalCurrInput" min="0" step="0.1" value="1520" />
+                  </div>
+                </div>
+
+                <div class="roommate-head" id="roommateHead">
                   <span></span>
-                  <span>室友姓名（勾选即参与分摊）</span>
+                  <span>室友（勾选参与）</span>
                   <span>分表 kWh</span>
                 </div>
                 <div id="roommateList"></div>
-                <div class="section-note" style="margin-top: 6px;">默认 3 人合租（A 260、B 90、C 50）；勾选或填入第 4 行即可切换为 4 人合租。</div>
+
+                <div class="btn-group" style="margin-top: 8px; margin-bottom: 0;">
+                  <button type="button" class="btn" id="addRoommateBtn">+ 添加室友</button>
+                  <button type="button" class="btn" id="rollMonthBtn" style="display: none;">本月表底结转为下月上期</button>
+                  <button type="button" class="btn" id="resetSplitBtn">恢复示例</button>
+                </div>
+              </div>
+
+              <div class="config-group" style="margin-bottom: 0;">
+                <h4>3. 顺带挂账：水费 / 燃气 / 宽带（可选，按人数均摊）</h4>
+                <div class="tier-inputs" style="margin-bottom: 0;">
+                  <div class="tier-cell">
+                    <label for="extraWater">水费（元）</label>
+                    <input type="number" id="extraWater" min="0" step="0.1" value="0" />
+                  </div>
+                  <div class="tier-cell">
+                    <label for="extraGas">燃气费（元）</label>
+                    <input type="number" id="extraGas" min="0" step="0.1" value="0" />
+                  </div>
+                  <div class="tier-cell">
+                    <label for="extraNet">宽带/物业（元）</label>
+                    <input type="number" id="extraNet" min="0" step="0.1" value="0" />
+                  </div>
+                </div>
               </div>
             </div>
 
@@ -204,7 +286,7 @@
                       <th class="num">粗暴人均</th>
                       <th class="num">综合均价法</th>
                       <th class="num">阶梯配额注水法</th>
-                      <th class="num">等效单价</th>
+                      <th class="num" id="splitTotalColHead">含水网总应付</th>
                     </tr>
                   </thead>
                   <tbody id="splitTableBody"></tbody>
@@ -232,7 +314,7 @@
                       <th class="num">二档占用</th>
                       <th class="num">三档占用</th>
                       <th class="num">合计电量</th>
-                      <th class="num">应付金额</th>
+                      <th class="num">电费应付</th>
                     </tr>
                   </thead>
                   <tbody id="splitAllocBody"></tbody>
@@ -246,7 +328,7 @@
         <div class="section-block">
           <h2 class="section-title">
             <span>B. 出租屋并发功率与跳闸上限估算器</span>
-            <span class="section-note">按 220V 单相交流与 GB/T 10963.1（IEC 60898-1）C 型热脱扣阈值核算</span>
+            <span class="section-note">支持多台同开（如 2 台空调/取暖器）与自定义功率；10A 排插独立按 220V/2200W 过热红线标尺核算</span>
           </h2>
 
           <div class="btn-group" id="breakerBtns" role="group" aria-label="保护设备规格">
@@ -259,23 +341,81 @@
           <div class="grid-split">
             <div>
               <div class="section-title" style="margin-bottom: 8px;">
-                <span>勾选同时开启的电器</span>
+                <span>选择同时开启的电器及台数</span>
                 <div style="display: flex; gap: 6px;">
                   <button type="button" class="btn" id="appResetDefaultBtn">演示超载组合</button>
                   <button type="button" class="btn" id="appClearBtn">清空</button>
                 </div>
               </div>
               <div class="appliance-grid" id="applianceGrid"></div>
+              <div class="field" style="margin-bottom: 0;">
+                <label for="customLoadWatts">
+                  <span>额外自定义负载（W，如第二台主机/电锅）</span>
+                  <span class="val" id="customLoadVal">0 W</span>
+                </label>
+                <input type="number" id="customLoadWatts" min="0" max="10000" step="50" value="0" />
+              </div>
             </div>
 
             <div>
               <div class="metrics" id="breakerMetrics" style="margin-top: 0;"></div>
 
               <div class="svg-frame" style="margin-bottom: 12px;">
-                <svg id="breakerSvg" viewBox="0 0 680 128" role="img" aria-label="并发电流与断路器跳闸上限水平电流表"></svg>
+                <svg id="breakerSvg" viewBox="0 0 680 132" role="img" aria-label="并发电流与断路器跳闸上限水平电流表"></svg>
               </div>
 
               <div id="breakerAlertBox"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section C: 10-Pulse Smart Meter Calibration Stopwatch -->
+        <div class="section-block">
+          <h2 class="section-title">
+            <span>C. 电表 10 脉冲测「快表」现场秒表</span>
+            <span class="section-note">拔掉屋内其他电器，只开一台纯电阻电水壶/取暖器，盯住电表红灯测 10 个脉冲间隔即可反算误差</span>
+          </h2>
+
+          <div class="grid-split">
+            <div class="config-group" style="margin-bottom: 0;">
+              <h4>1. 电表与测试负载参数</h4>
+              <div class="btn-group" id="pulseConstBtns" style="margin-bottom: 10px;">
+                <button type="button" class="btn" data-cimp="1200">1200 imp/kWh</button>
+                <button type="button" class="btn active" data-cimp="1600">1600 imp/kWh</button>
+                <button type="button" class="btn" data-cimp="3200">3200 imp/kWh</button>
+              </div>
+              <div class="tier-limits">
+                <div class="tier-cell">
+                  <label for="pulseLoadW">纯电阻电器铭牌（W）</label>
+                  <input type="number" id="pulseLoadW" min="100" max="5000" step="50" value="1000" />
+                </div>
+                <div class="tier-cell">
+                  <label for="pulseVoltage">电表实时电压（V）</label>
+                  <input type="number" id="pulseVoltage" min="180" max="250" step="1" value="220" />
+                </div>
+              </div>
+              <div class="tier-limits" style="margin-bottom: 0;">
+                <div class="tier-cell">
+                  <label for="pulseCount">计时脉冲间隔数</label>
+                  <input type="number" id="pulseCount" min="5" max="50" step="1" value="10" />
+                </div>
+                <div class="tier-cell">
+                  <label for="pulseManualSec">或手动填入耗时（秒）</label>
+                  <input type="number" id="pulseManualSec" min="0" step="0.1" placeholder="如 22.5" />
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="stopwatch-bar">
+                <div class="stopwatch-readout" id="pulseTimerDisplay">00.00 s</div>
+                <div class="btn-group" style="margin-bottom: 0;">
+                  <button type="button" class="btn primary" id="pulseStartStopBtn">第 0 次闪亮：开始计时</button>
+                  <button type="button" class="btn" id="pulseResetBtn">清零</button>
+                </div>
+              </div>
+              <div class="metrics" id="pulseMetrics"></div>
+              <div id="pulseAlertBox"></div>
             </div>
           </div>
         </div>
@@ -289,12 +429,12 @@
         </div>
       </section>
 
-      <!-- 03: Cleaning Chemistry & 30s Emergency Reference -->
+      <!-- 03: Cleaning Chemistry, Mix Checker & 30s Emergency Reference -->
       <section class="panel" id="panel-safety">
         <div class="lab-header">
           <div>
-            <h1 class="lab-title">03 · 污渍化学与出租屋安全 30 秒速查台</h1>
-            <p class="lab-subtitle">清洁按污渍酸碱方向对症下药，记住含氯漂白剂千万别碰酸；突发险情按物理原理先断源再处置。</p>
+            <h1 class="lab-title">03 · 污渍化学、混用排查与出租屋安全 30 秒速查台</h1>
+            <p class="lab-subtitle">清洁按污渍酸碱方向对症下药，动手前先查两种清洁剂能不能混用；突发险情按物理原理先断源再处置。</p>
           </div>
         </div>
 
@@ -302,17 +442,38 @@
         <div class="section-block">
           <h2 class="section-title">
             <span>A. 常见污渍化学对症速查</span>
-            <span class="section-note">点选污渍类型，立即查看 pH 方向、药剂水温步骤与禁区</span>
+            <span class="section-note">点选污渍类型，立即查看 pH 方向 / 作用机制、药剂水温步骤与禁区</span>
           </h2>
 
           <div class="btn-group" id="stainBtns" role="group" aria-label="污渍类型"></div>
           <div id="stainDetail"></div>
         </div>
 
-        <!-- Section B: 30s Emergency Cards -->
+        <!-- Section B: Cleaning Agent Mix Safety Checker -->
         <div class="section-block">
           <h2 class="section-title">
-            <span>B. 出租屋高发突发险情 30 秒处置卡</span>
+            <span>B. 清洁剂两两混用安全检查器</span>
+            <span class="section-note">动手倒药剂前选 A + B，3 秒确认会不会释放氯气 / 氯胺或暴沸喷溅</span>
+          </h2>
+
+          <div class="mix-picker">
+            <div class="field" style="margin-bottom: 0;">
+              <label for="mixAgentA"><span>药剂 A</span></label>
+              <select id="mixAgentA"></select>
+            </div>
+            <div class="mix-plus" aria-hidden="true">+</div>
+            <div class="field" style="margin-bottom: 0;">
+              <label for="mixAgentB"><span>药剂 B</span></label>
+              <select id="mixAgentB"></select>
+            </div>
+          </div>
+          <div id="mixResultBox" style="margin-top: 12px;"></div>
+        </div>
+
+        <!-- Section C: 30s Emergency Cards -->
+        <div class="section-block">
+          <h2 class="section-title">
+            <span>C. 出租屋高发突发险情 30 秒处置卡</span>
             <span class="section-note">先看绿框正确顺序，避开红框致命误操作</span>
           </h2>
 
@@ -329,14 +490,261 @@
         </div>
       </section>
 
-      <!-- 04: Field Inspection / Signing / Move-out Checklists -->
+      <!-- 04: Apartment Cost Comparison, Sunlight Shading & Indoor Air -->
+      <section class="panel" id="panel-compare">
+        <div class="lab-header">
+          <div>
+            <h1 class="lab-title">04 · 看房比价、冬至采光与室内空气小算台</h1>
+            <p class="lab-subtitle">看房最常纠结的三件事：民电贵租 vs 商电便宜租谁划算、冬至太阳到底能不能照进窗台、卧室关窗多久 CO₂ 让人犯困发霉。</p>
+          </div>
+        </div>
+
+        <!-- Section A: Apartment Cost Compare & Sublet Break-even -->
+        <div class="section-block">
+          <h2 class="section-title">
+            <span>A. 两套房源真实月成本比价（房租 + 民/商电 + 中介与服务费）</span>
+            <span class="section-note">按全年用电量折算真实月均支出，对齐 LIVE-02 / LIVE-08</span>
+          </h2>
+
+          <div class="grid-2" style="margin-bottom: 14px;">
+            <div class="config-group" style="margin-bottom: 0;">
+              <h4>房源 A（例如：普通住宅民电）</h4>
+              <div class="tier-limits">
+                <div class="tier-cell">
+                  <label for="aptARent">标价月租（元）</label>
+                  <input type="number" id="aptARent" min="0" step="100" value="3200" />
+                </div>
+                <div class="tier-cell">
+                  <label for="aptAElecType">电价类型</label>
+                  <select id="aptAElecType">
+                    <option value="residential" selected>民电三档（约0.52起）</option>
+                    <option value="commercial">固定 / 商电单价</option>
+                  </select>
+                </div>
+              </div>
+              <div class="tier-inputs" style="margin-bottom: 0;">
+                <div class="tier-cell">
+                  <label for="aptAElecRate">商电单价</label>
+                  <input type="number" id="aptAElecRate" min="0" step="0.05" value="0.55" disabled />
+                </div>
+                <div class="tier-cell">
+                  <label for="aptAExtra">物业网费/月</label>
+                  <input type="number" id="aptAExtra" min="0" step="10" value="100" />
+                </div>
+                <div class="tier-cell">
+                  <label for="aptAAgent">中介费/年</label>
+                  <input type="number" id="aptAAgent" min="0" step="100" value="1600" />
+                </div>
+              </div>
+            </div>
+
+            <div class="config-group" style="margin-bottom: 0;">
+              <h4>房源 B（例如：商电公寓 / 月付服务费）</h4>
+              <div class="tier-limits">
+                <div class="tier-cell">
+                  <label for="aptBRent">标价月租（元）</label>
+                  <input type="number" id="aptBRent" min="0" step="100" value="3000" />
+                </div>
+                <div class="tier-cell">
+                  <label for="aptBElecType">电价类型</label>
+                  <select id="aptBElecType">
+                    <option value="residential">民电三档（约0.52起）</option>
+                    <option value="commercial" selected>固定 / 商电单价</option>
+                  </select>
+                </div>
+              </div>
+              <div class="tier-inputs" style="margin-bottom: 0;">
+                <div class="tier-cell">
+                  <label for="aptBElecRate">商电单价</label>
+                  <input type="number" id="aptBElecRate" min="0" step="0.05" value="1.50" />
+                </div>
+                <div class="tier-cell">
+                  <label for="aptBExtra">物业网费/月</label>
+                  <input type="number" id="aptBExtra" min="0" step="10" value="150" />
+                </div>
+                <div class="tier-cell">
+                  <label for="aptBServiceFee">月服务费%</label>
+                  <input type="number" id="aptBServiceFee" min="0" max="20" step="0.5" value="5" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="field" style="max-width: 420px;">
+            <label for="compareAnnualKwh">
+              <span>预估单人年用电量（程序员居家办公典型 2400–3600 kWh）</span>
+              <span class="val" id="compareAnnualKwhVal">3000 kWh</span>
+            </label>
+            <input type="range" id="compareAnnualKwh" min="1200" max="6000" step="100" value="3000" />
+          </div>
+
+          <div class="metrics" id="compareMetrics"></div>
+          <div id="compareVerdictBox"></div>
+
+          <details class="sub-details">
+            <summary>附：提前退租（赔 1 个月押金） vs 自己降价转租盈亏平衡速算（calc/02.py）</summary>
+            <div class="tier-inputs" style="margin-top: 10px;">
+              <div class="tier-cell">
+                <label for="subRent">月租金（元）</label>
+                <input type="number" id="subRent" min="500" step="100" value="4500" />
+              </div>
+              <div class="tier-cell">
+                <label for="subRemain">剩余租期（月）</label>
+                <input type="number" id="subRemain" min="1" max="24" step="1" value="6" />
+              </div>
+              <div class="tier-cell">
+                <label for="subVacant">预计空置（天）</label>
+                <input type="number" id="subVacant" min="0" max="60" step="1" value="15" />
+              </div>
+            </div>
+            <div class="tier-limits" style="margin-bottom: 8px;">
+              <div class="tier-cell">
+                <label for="subSubsidy">转租每月补贴（元/月）</label>
+                <input type="number" id="subSubsidy" min="0" step="50" value="300" />
+              </div>
+              <div class="tier-cell">
+                <label for="subTransfer">更名/手续费（元）</label>
+                <input type="number" id="subTransfer" min="0" step="50" value="500" />
+              </div>
+            </div>
+            <div id="subletResultBox"></div>
+          </details>
+        </div>
+
+        <!-- Section B: Winter-Solstice Sunlight Shading -->
+        <div class="section-block">
+          <h2 class="section-title">
+            <span>B. 冬至正午采光与南楼遮挡速算（calc/01.py）</span>
+            <span class="section-note">按层高 3.0 m、窗台距地面 0.9 m 核算冬至与春秋分正午是否见光</span>
+          </h2>
+
+          <div class="grid-aside">
+            <div class="config-group" style="margin-bottom: 0;">
+              <h4>楼栋与城市参数</h4>
+              <div class="btn-group" id="sunCityBtns" style="margin-bottom: 10px;"></div>
+              <div class="field">
+                <label for="sunLat">
+                  <span>纬度（°N）</span>
+                  <span class="val" id="sunLatVal">40.0°N</span>
+                </label>
+                <input type="range" id="sunLat" min="18" max="46" step="0.5" value="40" />
+              </div>
+              <div class="field">
+                <label for="sunSouthFloors">
+                  <span>南侧遮挡楼层数（按 3 m/层）</span>
+                  <span class="val" id="sunSouthFloorsVal">30 层（90 m）</span>
+                </label>
+                <input type="range" id="sunSouthFloors" min="4" max="40" step="1" value="30" />
+              </div>
+              <div class="field">
+                <label for="sunSpacing">
+                  <span>前后楼间距 D</span>
+                  <span class="val" id="sunSpacingVal">50 m</span>
+                </label>
+                <input type="range" id="sunSpacing" min="10" max="120" step="2" value="50" />
+              </div>
+              <div class="field" style="margin-bottom: 0;">
+                <label for="sunTargetFloor">
+                  <span>你看的楼层</span>
+                  <span class="val" id="sunTargetFloorVal">10 楼</span>
+                </label>
+                <input type="range" id="sunTargetFloor" min="1" max="35" step="1" value="10" />
+              </div>
+            </div>
+
+            <div>
+              <div class="metrics" id="sunMetrics" style="margin-top: 0;"></div>
+              <div class="svg-frame" style="margin-bottom: 10px;">
+                <svg id="sunSvg" viewBox="0 0 680 220" role="img" aria-label="冬至正午南楼影长与楼层遮挡剖面图"></svg>
+              </div>
+              <div id="sunAlertBox"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section C: Indoor CO2 & Condensation Risk -->
+        <div class="section-block">
+          <h2 class="section-title">
+            <span>C. 关窗 CO₂ 犯困时长与北墙结露防霉估算（calc/07.py）</span>
+            <span class="section-note">单区充分混合模型（19 L/h·人）+ Magnus 露点公式（假设未保温外墙低 5℃）</span>
+          </h2>
+
+          <div class="grid-2">
+            <div class="config-group" style="margin-bottom: 0;">
+              <h4>卧室空间与换气状态</h4>
+              <div class="field">
+                <label for="airArea">
+                  <span>卧室面积（层高按 2.7 m）</span>
+                  <span class="val" id="airAreaVal">12 m²（32.4 m³）</span>
+                </label>
+                <input type="range" id="airArea" min="6" max="30" step="1" value="12" />
+              </div>
+              <div class="tier-limits">
+                <div class="tier-cell">
+                  <label for="airPeople">室内人数</label>
+                  <select id="airPeople">
+                    <option value="1" selected>1 人独住 / 办公</option>
+                    <option value="2">2 人同住</option>
+                  </select>
+                </div>
+                <div class="tier-cell">
+                  <label for="airAch">门窗密闭状态</label>
+                  <select id="airAch">
+                    <option value="0.15">严密塑钢关窗（ACH 0.15）</option>
+                    <option value="0.30" selected>普通老房关窗（ACH 0.30）</option>
+                    <option value="1.00">窗留 2 cm 微缝（ACH 1.00）</option>
+                  </select>
+                </div>
+              </div>
+              <div class="tier-limits" style="margin-bottom: 0;">
+                <div class="tier-cell">
+                  <label for="airTemp">室内温度（℃）</label>
+                  <input type="number" id="airTemp" min="5" max="35" step="1" value="26" />
+                </div>
+                <div class="tier-cell">
+                  <label for="airRh">室内相对湿度（% RH）</label>
+                  <input type="number" id="airRh" min="15" max="95" step="5" value="75" />
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="metrics" id="airMetrics" style="margin-top: 0;"></div>
+              <div id="airAlertBox"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="note-link-bar">
+          <span>对应公开笔记：LIVE-01 看房采光 · LIVE-02 租房合同 · LIVE-07 室内通风与防霉</span>
+          <div class="note-links">
+            <a href="./notes/01-apartment-hunting-physical-checks/">第 01 章 →</a>
+            <a href="./notes/02-lease-contracts-deposit-and-handover/">第 02 章 →</a>
+            <a href="./notes/07-indoor-co2-humidity-mold-and-ventilation/">第 07 章 →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05: Multi-Apartment Field Inspection / Signing / Move-out Checklists -->
       <section class="panel" id="panel-checklist">
         <div class="lab-header">
           <div>
-            <h1 class="lab-title">04 · 看房 / 合租签约 / 退租现场核对清单</h1>
-            <p class="lab-subtitle">带到现场逐项打勾，勾选状态自动保存在本机浏览器中；支持一键复制文本发给室友或打印成纸质单。</p>
+            <h1 class="lab-title">05 · 多房源看房 / 签约 / 退租核对清单</h1>
+            <p class="lab-subtitle">看房一趟常看三五套：可新建多套房源分别打勾并记录现场短备注（自动存本机、离线 PWA 弱网可用），支持横向对比、复制文本与打印。</p>
           </div>
         </div>
+
+        <!-- Apartment Profile Switcher -->
+        <div class="profile-bar no-print">
+          <div class="profile-tabs" id="profileTabs"></div>
+          <div class="profile-actions">
+            <button type="button" class="btn" id="addProfileBtn">+ 新建房源档案</button>
+            <button type="button" class="btn" id="renameProfileBtn">重命名</button>
+            <button type="button" class="btn" id="deleteProfileBtn">删除当前</button>
+          </div>
+        </div>
+
+        <div id="profileCompareWrap" class="no-print" style="margin-bottom: 14px; display: none;"></div>
 
         <div class="btn-group no-print" id="checkSceneBtns" role="group" aria-label="核对场景">
           <button type="button" class="btn active" data-scene="viewing">1. 看房现场排查（12 项）</button>
@@ -356,7 +764,7 @@
 
         <div class="btn-group no-print" style="justify-content: space-between; align-items: center;">
           <div class="btn-group" style="margin-bottom: 0;">
-            <button type="button" class="btn primary" id="copyCheckBtn">复制当前场景清单（含勾选状态）</button>
+            <button type="button" class="btn primary" id="copyCheckBtn">复制当前房源清单（含备注）</button>
             <button type="button" class="btn" id="printCheckBtn">打印当前清单</button>
           </div>
           <button type="button" class="btn" id="clearCheckBtn">清空本场景勾选</button>
@@ -377,10 +785,11 @@
   </div>
 
   <footer class="site-footer">
-    <span>本地纯静态工具台：所有参数、电费分摊与勾选进度均只在当前浏览器本地计算和保存，不上传任何数据。</span>
-    <span><a href="./notes/">进入公开笔记（12 章）</a></span>
+    <span>本地纯静态工具台（支持 PWA 离线缓存）：所有参数、电费分摊、房源备注与勾选进度均仅保存在当前浏览器本地，不上传任何数据。</span>
+    <span><a href="./notes/">进入公开笔记（12 章）</a> · <a href="https://github.com/zyaochen/programmer-living-guide">GitHub 仓库</a></span>
   </footer>
 
+  <script src="./calc_core.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>

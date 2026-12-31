@@ -122,7 +122,7 @@ $$
 
 ## 五、数据验算（`calc/08.py`）
 
-运行 `python3 calc/08.py`，核对年用电 $`2400\text{–}3600\ \text{kWh}`$ 下的民商电费差额、典型合租电器组合在 GB/T 10963.1 C 型断路器与 10 A 插排上的过载判定、`1200 / 1600 / 3200 imp/kWh` 电表的 6 分钟校准脉冲数，以及冬季热泵空调 vs 电阻取暖器的 COP 费用差：
+运行 [`calc/08.py`](../calc/08.py)（`python3 calc/08.py`，日常排查可直接打开[在线工具台 · 跳闸功率器与 10 脉冲测快表秒表](../#power)），核对年用电 $`2400\text{–}3600\ \text{kWh}`$ 下的民商电费差额、典型合租电器组合在 GB/T 10963.1 C 型断路器与 10 A 插排上的过载判定、`1200 / 1600 / 3200 imp/kWh` 电表的 6 分钟校准脉冲数，以及冬季热泵空调 vs 电阻取暖器的 COP 费用差：
 
 ```text
 == 1. Annual Electricity Bill: Residential Tiered vs Commercial/Landlord Rate ==

@@ -111,7 +111,7 @@ ANC 耳机真正的护耳价值不是「完全静音」，而是把耳道内的�
 
 ## 五、数据验算（`calc/06.py`）
 
-运行 `python3 calc/06.py`，验证不同缝隙占比对 30 dB 门板综合隔声量的拉低幅度、多声源分贝对数叠加结果，以及 NIOSH 85 dBA / 3 dB 交换率下的安全暴露时长：
+运行 [`calc/06.py`](../calc/06.py)（`python3 calc/06.py`，看房关窗测噪音可搭配[在线工具台 · 看房核对清单](../#checklist)使用），验证不同缝隙占比对 30 dB 门板综合隔声量的拉低幅度、多声源分贝对数叠加结果，以及 NIOSH 85 dBA / 3 dB 交换率下的安全暴露时长：
 
 ```text
 == 1. Composite Transmission Loss (30 dB Solid Door, Area = 16000 cm^2) ==
