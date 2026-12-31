@@ -63,7 +63,9 @@ def _verify_built_site(site_dir: Path) -> None:
         raise RuntimeError(f"built site missing required files: {missing}")
 
     notes_index = (site_dir / "notes" / "index.html").read_text(encoding="utf-8")
-    broken_root = 'href="https://github.com/zyaochen/programmer-living-guide/tree/main/."'
+    broken_root = (
+        'href="https://github.com/zyaochen/programmer-living-guide/tree/main/."'
+    )
     if broken_root in notes_index:
         raise RuntimeError(
             "notes/index.html workbench link was rewritten to GitHub repo root"
