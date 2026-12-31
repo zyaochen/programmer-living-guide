@@ -147,6 +147,18 @@ class HooksTest(unittest.TestCase):
         self.assertEqual(self.render("[m](../missing.py)"), "[m](../missing.py)")
         self.assertEqual(self.render("`[c](../02-ledger)`"), "`[c](../02-ledger)`")
         self.assertEqual(self.render("[u](https://x.org/a)"), "[u](https://x.org/a)")
+        self.assertEqual(
+            self.render("[wb](../)", src="README.md"),
+            "[wb](../)",
+        )
+        self.assertEqual(
+            self.render("[wb](../#power)", src="README.md"),
+            "[wb](../#power)",
+        )
+        self.assertEqual(
+            self.render("[wb](../#ergo)", src="04-desk.md"),
+            "[wb](../../#ergo)",
+        )
 
 
 if __name__ == "__main__":

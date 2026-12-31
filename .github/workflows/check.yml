@@ -17,8 +17,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install ruff==0.17.6
-      - run: ruff check tools docs-site
+      - run: ruff check tools docs-site calc
       - run: ruff format --check tools docs-site
+      - run: node --check workbench/calc_core.js
+      - run: node --check workbench/app.js
+      - run: node workbench/test_calc_core.js
       - run: python -m unittest discover -s tools
       - run: python -m unittest discover -s docs-site
       - run: python tools/check_book.py --all

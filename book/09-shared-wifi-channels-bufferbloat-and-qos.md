@@ -98,7 +98,7 @@ $$
 
 ## 五、数据验算（`calc/09.py`）
 
-运行 `python3 calc/09.py`，核对 2.4 GHz 频段 20 MHz 信道重叠矩阵、不同缓冲区大小与带宽下的 Bufferbloat FIFO 排队延迟，以及 2.4 GHz 与 5 GHz 自由空间路径损耗差值：
+运行 [`calc/09.py`](../calc/09.py)（`python3 calc/09.py`，看房核查光猫与墙面网口见[在线工具台 · 看房核对清单](../#checklist)），核对 2.4 GHz 频段 20 MHz 信道重叠矩阵、不同缓冲区大小与带宽下的 Bufferbloat FIFO 排队延迟，以及 2.4 GHz 与 5 GHz 自由空间路径损耗差值：
 
 ```text
 == 1. 2.4 GHz 20 MHz Channel Spectral Overlap Matrix (MHz) ==

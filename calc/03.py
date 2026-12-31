@@ -153,5 +153,22 @@ def main() -> None:
         print(f"{k:<6} {t1:>9.1f} {t2:>9.1f} {t3:>9.1f} {effective_kwh[k]:>10.1f} {m_marginal[k]:>10.2f}")
 
 
-if __name__ == "__main__":
+
+def _cli(argv: list[str] | None = None) -> int:
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--list-params",
+        action="store_true",
+        help="print module docstring and exit",
+    )
+    args = parser.parse_args(argv)
+    if args.list_params:
+        print((__doc__ or "").strip())
+        return 0
     main()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(_cli())

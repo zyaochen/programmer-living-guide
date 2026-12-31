@@ -114,5 +114,22 @@ def main() -> None:
     print(f"  15 vacant days + transfer fee = {fixed_15d:.0f} CNY -> break-even remaining = {max_rem:.2f} months")
 
 
-if __name__ == "__main__":
+
+def _cli(argv: list[str] | None = None) -> int:
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--list-params",
+        action="store_true",
+        help="print module docstring and exit",
+    )
+    args = parser.parse_args(argv)
+    if args.list_params:
+        print((__doc__ or "").strip())
+        return 0
     main()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(_cli())

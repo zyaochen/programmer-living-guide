@@ -1,0 +1,19 @@
+{
+  "name": "程序员的租房、合租与居家环境指南 · 工具台",
+  "short_name": "租房居家工具台",
+  "description": "不破墙、可搬走的租房合租与居家环境纯本地工具台：窄桌工位、合租电费与快表秒表、污渍混用速查、看房比价采光与多房源清单。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1D4ED8",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

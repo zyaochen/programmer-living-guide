@@ -70,6 +70,10 @@ class LabTests(unittest.TestCase):
             rc, out = lab.run_script(p, quiet=True)
             self.assertEqual(rc, 0, f"{p.name} failed:\n{out}")
 
+    def test_lab_cli_accepts_dash_all_flag(self):
+        self.assertEqual(lab.main(["list"]), 0)
+        self.assertEqual(lab.main(["--all"]), 0)
+
 
 if __name__ == "__main__":
     unittest.main()

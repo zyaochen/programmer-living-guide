@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Linter for the systems-fundamentals knowledge archive.
+"""Linter for the programmer-living-guide knowledge archive.
 
 Enforces factual archive discipline:
 - Heading format `# PREFIX-NN｜Stage｜Title` aligned with book.json

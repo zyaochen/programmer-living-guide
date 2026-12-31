@@ -636,6 +636,13 @@ input[type="range"] {
 }
 
 /* Tab 02: Roommates & Tiers */
+.tier-limits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
 .tier-inputs {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -652,10 +659,14 @@ input[type="range"] {
 
 .roommate-row {
   display: grid;
-  grid-template-columns: 20px minmax(0, 1fr) 92px;
-  gap: 8px;
+  grid-template-columns: 20px minmax(0, 1fr) 86px 24px;
+  gap: 6px;
   align-items: center;
   margin-bottom: 7px;
+}
+
+.roommate-row.readings-mode {
+  grid-template-columns: 20px minmax(0, 1fr) 72px 72px 24px;
 }
 
 .roommate-row input[type="checkbox"] {
@@ -671,13 +682,182 @@ input[type="range"] {
   opacity: 0.45;
 }
 
+.rm-del {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  padding: 2px;
+  border-radius: 2px;
+}
+
+.rm-del:hover {
+  color: var(--danger);
+  background: var(--danger-soft);
+}
+
 .roommate-head {
   display: grid;
-  grid-template-columns: 20px minmax(0, 1fr) 92px;
-  gap: 8px;
+  grid-template-columns: 20px minmax(0, 1fr) 86px 24px;
+  gap: 6px;
   font-size: 11.5px;
   color: var(--muted);
   margin-bottom: 5px;
+}
+
+.roommate-head.readings-mode {
+  grid-template-columns: 20px minmax(0, 1fr) 72px 72px 24px;
+}
+
+/* Tab 02: Appliance Stepper & Stopwatch */
+.appliance-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.step-btn {
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 3px;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+}
+
+.step-btn:hover {
+  border-color: var(--border-strong);
+}
+
+.step-qty {
+  min-width: 16px;
+  text-align: center;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.stopwatch-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 3px;
+}
+
+.stopwatch-readout {
+  font-family: var(--mono);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+/* Tab 03: Mix Checker & Non-Aqueous Badge */
+.mix-picker {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 28px minmax(0, 1fr);
+  gap: 8px;
+  align-items: end;
+}
+
+.mix-plus {
+  text-align: center;
+  font-family: var(--mono);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--muted);
+  padding-bottom: 6px;
+}
+
+.mech-banner {
+  padding: 8px 10px;
+  border: 1px solid var(--safe);
+  background: var(--safe-soft);
+  color: var(--safe);
+  border-radius: 3px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Tab 04: Sub-details */
+.sub-details {
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 10px 12px;
+  background: var(--surface);
+  margin-top: 12px;
+  font-size: 12.5px;
+}
+
+.sub-details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Tab 05: Multi-Property Profile Bar & Per-Item Notes */
+.profile-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 3px;
+  margin-bottom: 12px;
+}
+
+.profile-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.checklist-note-input {
+  margin-top: 6px;
+  width: 100%;
+  border: 1px dashed var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  border-radius: 3px;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-family: inherit;
+}
+
+.checklist-note-input:focus {
+  border-style: solid;
+  border-color: var(--accent);
+  outline: none;
+}
+
+.checklist-note-print {
+  display: none;
+  margin-top: 3px;
+  font-size: 11.5px;
+  color: var(--ink);
 }
 
 .table-scroll {
@@ -1127,9 +1307,15 @@ input[type="range"] {
   .appliance-grid {
     grid-template-columns: 1fr;
   }
+  .mix-picker {
+    grid-template-columns: 1fr;
+  }
+  .mix-plus {
+    padding-bottom: 0;
+  }
 }
 
-/* Print styles (optimized for Tab 04 field checklist) */
+/* Print styles (optimized for Tab 05 field checklist) */
 @media print {
   :root,
   [data-theme="dark"] {
@@ -1182,5 +1368,11 @@ input[type="range"] {
   .progress-bar-box {
     padding: 8px 10px;
     margin-bottom: 10px;
+  }
+  .checklist-note-input {
+    display: none !important;
+  }
+  .checklist-note-print {
+    display: block !important;
   }
 }
